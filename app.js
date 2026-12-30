@@ -21,6 +21,15 @@
   $("hats").innerHTML = (P.hats || []).map(h => `<span>${esc(h)}</span>`).join("");
   $("yr").textContent = new Date().getFullYear();
 
+  const J = P.currentJob;
+  if (J) {
+    if ($("jobbadge")) $("jobbadge").textContent = `${J.title} at ${J.company}`;
+    if ($("locsep")) $("locsep").textContent = " \u00b7 ";
+    if ($("jobco")) $("jobco").textContent = J.company;
+    if ($("jobrole")) $("jobrole").textContent = `${J.title} \u00b7 ${J.product} \u00b7 since ${J.since}`;
+    if ($("jobtext")) $("jobtext").textContent = J.text;
+  }
+
   const hero = P.featured[0];
   if (hero) $("hero-media").innerHTML = vid(hero, false, true) + cap(hero.title, hero.channel);
 
@@ -65,6 +74,20 @@
                 loading="lazy" scrolling="no" frameborder="0" allowtransparency="true"
                 allow="encrypted-media; picture-in-picture; clipboard-write"></iframe>
         <figcaption><b>${esc(p.title)}</b><span>${esc(p.type === "reel" ? "Reel" : "Post")} &middot; @${esc(p.account)} &middot; ${esc(p.note)}</span></figcaption>
+      </figure>`).join("");
+  }
+
+  // Facebook reels: Facebook's video plugin in an iframe, same card style as Instagram.
+  const fb = P.facebook || [];
+  if ($("fbgrid") && fb.length) {
+    $("fbgrid").innerHTML = fb.map(p => `
+      <figure class="ig fb">
+        <iframe class="fb-frame"
+                src="https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(p.url)}&show_text=false&width=340"
+                width="340" height="600" scrolling="no" frameborder="0" allowfullscreen="true"
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+                title="${esc(p.title)}"></iframe>
+        <figcaption><b>${esc(p.title)}</b><span>Reel &middot; ${esc(p.when)} &middot; @${esc(p.page)} &middot; ${esc(p.note)}</span></figcaption>
       </figure>`).join("");
   }
 

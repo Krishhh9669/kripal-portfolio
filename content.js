@@ -38,6 +38,15 @@ window.PORTFOLIO = {
     resume: ""    // no PDF resume yet, so the button stays hidden
   },
 
+  // Highlighted in the hero badge and in its own band.
+  currentJob: {
+    title: "Technical Support Manager",
+    company: "MR Softwares",
+    product: "eSchoolApp, the school ERP used across India",
+    since: "Oct 2022",
+    text: "I lead technical support for eSchoolApp, build the automations my support and sales teams use every day, and make the brand's marketing videos."
+  },
+
   // Short summary strip under the hero. No follower or view counts on the page.
   highlights: [
     { title: "Krishhh Tales", text: "My own Hindi mythology and mystery channel: script, voice, frames, sound and the final cut." },
@@ -73,10 +82,6 @@ window.PORTFOLIO = {
     { id: "S8FiMubFlsY", title: "Fee EMI for schools, full fees upfront", note: "Product promo Short", vertical: true },
     { id: "T4lHA2YXySE", title: "eSchoolApp Smart Attendance Terminal", note: "Product promo Short", vertical: true },
     { id: "wW8Wo0sWa8k", title: "Every student. One screen.", note: "Feature launch Short", vertical: true },
-    { id: "VZNku_lpTLA", title: "10 तारीख़ हो गई। बकाया किसका?", note: "Fee-collection story Short", vertical: true },
-    { id: "3NLl1Xcojvo", title: "Listen to one parent", note: "Parent story edit", vertical: true },
-    { id: "52Hrn0ee7gA", title: "घना कोहरा, और स्कूल बस कहाँ है?", note: "Story-led product film", vertical: false },
-    { id: "Q4HLPkvx-ag", title: "Same fever. Two different mornings.", note: "Emotional story ad", vertical: false },
     { id: "kRsaQUrfh0k", title: "Fees pending again? Automate fee collection", note: "Product explainer", vertical: false },
     { id: "4ZiU8_ZkG04", title: "Attendance: teacher app, face, thumb & RFID", note: "Feature explainer", vertical: false }
   ],
@@ -114,6 +119,16 @@ window.PORTFOLIO = {
     { id: "DfEP_x0AGlB", url: "https://www.instagram.com/p/DfEP_x0AGlB/", type: "reel", account: "scsapp_mrs",
       title: "Tomorrow's cause list, without the PDF",
       note: "SCS reel: only your listed matters delivered automatically, instead of scrolling through cause-list PDFs." }
+  ],
+
+  // Facebook reels, rendered with Facebook's own video plugin.
+  facebook: [
+    { id: "1128546251860315", url: "https://www.facebook.com/reel/1128546251860315/", when: "16 Nov 2023", page: "महेशपरमार अच्छा है यार",
+      title: "Campaign reel: मेरी विधानसभा, मेरा परिवार",
+      note: "Rhyme about the assembly and the family, over a leader walking through fields." },
+    { id: "984461722635460", url: "https://www.facebook.com/reel/984461722635460/", when: "12 Nov 2023", page: "महेशपरमार अच्छा है यार",
+      title: "Campaign reel: #लहर",
+      note: "A 28-second procession reel: flags, garlands and petals." }
   ],
 
   // Videos stored in this repo (folder: videos/). For files from Drive that aren't on YouTube.
