@@ -156,15 +156,16 @@ window.PORTFOLIO = {
 
   // Projects outside video: tools and systems I built.
   projects: [
-    { name: "QA Master Tracking System", tag: "Google Apps Script", text: "QA tracker with SLA enforcement, stale-ticket detection, regression tracking, a performance dashboard and Google Chat alerts." },
-    { name: "Hot Lead Sync & WaahApp Analyzer", tag: "Python · Apps Script · Gemini", text: "Pulls WhatsApp leads, cross-checks them with the CRM, classifies them with Gemini, syncs hot leads overnight and shows them on a web dashboard for the sales team." },
-    { name: "Missed-call alert system", tag: "Apps Script · Google Chat", text: "Reads call records and flags every unanswered support call in a Google Chat space until someone calls back." },
-    { name: "Demo reminder utility", tag: "WhatsApp Business API · Apps Script", text: "Sends clients WhatsApp reminders when a demo is booked, on the day and 10 minutes before, and alerts the sales team." },
-    { name: "Subscriber email automation", tag: "Google Apps Script", text: "Automated email flows for product subscribers." },
-    { name: "Expense entry & confirmation mails", tag: "Google Forms · Apps Script", text: "Gives every expense form entry a serial number and sends a confirmation email automatically." },
-    { name: "Lead data pipelines", tag: "Python · scraping", text: "Collects and cleans public datasets of schools, coaching centres and institutes for sales outreach." },
-    { name: "Multi-agent video pipeline", tag: "AI agents · Google Sheets", text: "One Google Sheet hub that several AI agents read and update: topics, scripts, approvals, posting schedule and analytics for Krishhh Tales." }
+    { name: "QA Master Tracking System", stack: ["Google Apps Script"], text: "QA tracker with SLA enforcement, stale-ticket detection, regression tracking, a performance dashboard and Google Chat alerts." },
+    { name: "Hot Lead Sync and WaahApp Analyzer", stack: ["Python", "Apps Script", "Gemini"], text: "Pulls WhatsApp leads, cross-checks them with the CRM, classifies them with Gemini, syncs hot leads overnight and shows them on a web dashboard for the sales team." },
+    { name: "Missed-call alert system", stack: ["Apps Script", "Google Chat"], text: "Reads call records and flags every unanswered support call in a Google Chat space until someone calls back." },
+    { name: "Demo reminder utility", stack: ["WhatsApp Business API", "Apps Script"], text: "Sends clients WhatsApp reminders when a demo is booked, on the day and 10 minutes before, and alerts the sales team." },
+    { name: "Subscriber email automation", stack: ["Google Apps Script"], text: "Automated email flows for product subscribers." },
+    { name: "Expense entry and confirmation mails", stack: ["Google Forms", "Apps Script"], text: "Gives every expense form entry a serial number and sends a confirmation email automatically." },
+    { name: "Lead data pipelines", stack: ["Python", "scraping"], text: "Collects and cleans public datasets of schools, coaching centres and institutes for sales outreach." },
+    { name: "Multi-agent video pipeline", stack: ["AI agents", "Google Sheets"], text: "One Google Sheet hub that several AI agents read and update: topics, scripts, approvals, posting schedule and analytics for Krishhh Tales." }
   ],
+
 
   // How I make a video. Shown as steps.
   process: [

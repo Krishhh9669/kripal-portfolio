@@ -49,7 +49,7 @@
     $("localwrap").hidden = false;
     $("localgrid").innerHTML = lv.map(v => `<div><div class="vid ${v.vertical ? "v" : "h"} local"><video controls preload="none" playsinline ${v.poster ? `poster="${esc(v.poster)}"` : ""} src="${esc(v.file)}"></video></div>${cap(v.title, v.note)}</div>`).join("");
   }
-  $("projectgrid").innerHTML = (P.projects || []).map(p => `<article class="proj"><small>${esc(p.tag)}</small><b>${esc(p.name)}</b><p>${esc(p.text)}</p></article>`).join("");
+  $("projectgrid").innerHTML = (P.projects || []).map(p => `<article class="proj"><b>${esc(p.name)}</b><p>${esc(p.text)}</p><div class="tags">${(p.stack || []).map(s => `<span>${esc(s)}</span>`).join("")}</div></article>`).join("");
   $("steps").innerHTML = P.process.map(p => `<li><b>${esc(p.step)}</b><p>${esc(p.text)}</p></li>`).join("");
   $("skills").innerHTML = P.skills.map(g => `<div><h4>${esc(g.group)}</h4><div class="chips">${g.items.map(i => `<span>${esc(i)}</span>`).join("")}</div></div>`).join("");
 
