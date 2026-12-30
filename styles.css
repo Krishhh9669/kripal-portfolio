@@ -90,3 +90,30 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:28px;border-top
 .proj b{display:block;font:600 19px Poppins;margin:6px 0 8px}
 .proj p{margin:0;color:var(--mut)}
 .vid.local{cursor:auto}.vid video{width:100%;height:100%;object-fit:contain;background:#000;display:block}
+
+/* ---------- about / experience / education / certifications ---------- */
+.mt{margin-top:64px}
+.about-text{max-width:78ch}
+.about-text p{color:var(--mut);margin:0 0 16px}
+.org{display:block;color:var(--acc);font-size:14px;margin:2px 0 6px}
+.job p{margin:0}
+.job ul{margin:10px 0 0;padding-left:20px;color:var(--mut)}
+.job li{margin-bottom:6px}
+.certs{padding:0;list-style:none;margin:0}
+.certs li{padding:12px 0;border-bottom:1px solid var(--line)}
+.certs li b{display:block;font-weight:600}
+.certs li span{color:var(--mut);font-size:14px}
+
+/* ---------- instagram embeds ---------- */
+.iggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:32px;align-items:start}
+.ig{margin:0}
+.ig .instagram-media{margin:0 !important;min-width:0 !important;width:100% !important;max-width:100% !important;background:#fff !important;border:1px solid var(--line) !important;border-radius:14px !important}
+.ig-frame{width:100%;border:0;border-radius:14px;background:#fff;display:block}
+.ig-frame.tall{height:679px}
+.ig-frame.square{height:585px}
+.ig figcaption{margin-top:12px}
+.ig figcaption b{display:block;font-weight:600}
+.ig figcaption span{color:var(--mut);font-size:14px}
+.ig-note{color:var(--mut);font-size:14px;margin-top:26px}
+.ig-note a{color:var(--acc)}
+@media(max-width:900px){.iggrid{grid-template-columns:minmax(0,1fr)}.ig-frame.tall{height:560px}}

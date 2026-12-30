@@ -36,8 +36,37 @@
   $("projectgrid").innerHTML = (P.projects || []).map(p => `<article class="proj"><small>${esc(p.tag)}</small><b>${esc(p.name)}</b><p>${esc(p.text)}</p></article>`).join("");
   $("steps").innerHTML = P.process.map(p => `<li><b>${esc(p.step)}</b><p>${esc(p.text)}</p></li>`).join("");
   $("skills").innerHTML = P.skills.map(g => `<div><h4>${esc(g.group)}</h4><div class="chips">${g.items.map(i => `<span>${esc(i)}</span>`).join("")}</div></div>`).join("");
-  $("exp").innerHTML = P.experience.map(e => `<div class="job"><small>${esc(e.when)}</small><b>${esc(e.title)}</b><p>${esc(e.text)}</p></div>`).join("");
-  $("ach").innerHTML = P.achievements.map(a => `<li>${esc(a)}</li>`).join("");
+
+  // About
+  if ($("about-text")) $("about-text").innerHTML = (P.about || []).map(t => `<p>${esc(t)}</p>`).join("");
+
+  // Experience, education, certifications
+  const job = e => `<div class="job">
+      <small>${esc(e.when)}</small>
+      <b>${esc(e.title)}</b>
+      ${e.org ? `<span class="org">${esc(e.org)}</span>` : ""}
+      ${e.text ? `<p>${esc(e.text)}</p>` : ""}
+      ${(e.points || []).length ? `<ul>${e.points.map(p => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}
+    </div>`;
+  if ($("exp")) $("exp").innerHTML = (P.experience || []).map(job).join("");
+  if ($("edu")) $("edu").innerHTML = (P.education || []).map(job).join("");
+  if ($("certs")) $("certs").innerHTML = (P.certifications || []).map(c => `<li><b>${esc(c.name)}</b><span>${esc(c.issuer)} &middot; ${esc(c.when)}</span></li>`).join("");
+  $("ach").innerHTML = (P.achievements || []).map(a => `<li>${esc(a)}</li>`).join("");
+
+  // Instagram: Instagram's own embed page in an iframe - the same embed markup
+  // Instagram's embed.js produces, but deterministic (no script race, no duplicates).
+  const ig = P.instagram || [];
+  if ($("iggrid") && ig.length) {
+    $("iggrid").innerHTML = ig.map(p => `
+      <figure class="ig">
+        <iframe class="ig-frame ${p.type === "reel" ? "tall" : "square"}"
+                src="https://www.instagram.com/p/${esc(p.id)}/embed/captioned/"
+                title="${esc(p.title)} - Instagram ${p.type === "reel" ? "reel" : "post"} by @${esc(p.account)}"
+                loading="lazy" scrolling="no" frameborder="0" allowtransparency="true"
+                allow="encrypted-media; picture-in-picture; clipboard-write"></iframe>
+        <figcaption><b>${esc(p.title)}</b><span>${esc(p.type === "reel" ? "Reel" : "Post")} &middot; @${esc(p.account)} &middot; ${esc(p.note)}</span></figcaption>
+      </figure>`).join("");
+  }
 
   const c = P.contact, items = [];
   if (c.email) items.push(c.email.startsWith("[") ? `<span>${esc(c.email)}</span>` : `<a href="mailto:${esc(c.email)}">${esc(c.email)}</a>`);
