@@ -55,6 +55,24 @@ window.PORTFOLIO = {
     { title: "Operations", text: "Four software products at MR Softwares, from support to sales and client success." }
   ],
 
+  // Journey: how far the Krishhh Tales channels have come. Every figure below was read
+  // from the public channel and profile pages on 30 December 2026; re-read the same
+  // pages to update them. Views totals for Instagram and Facebook are only visible in
+  // those accounts' own insights, so they are not shown here.
+  journey: {
+    started: "28 November 2026",
+    lede: "All three Krishhh Tales channels went live on 28 November 2026. Since then: 45 videos published on YouTube, 155,396 views there, and about 28,800 people following across YouTube, Instagram and Facebook.",
+    stats: [
+      { value: "45", label: "Videos published on YouTube" },
+      { value: "155,396", label: "Views on YouTube" },
+      { value: "263", label: "YouTube subscribers" },
+      { value: "3,527", label: "Instagram followers" },
+      { value: "25,000+", label: "Facebook followers" },
+      { value: "\u224828,800", label: "Following across all three" }
+    ],
+    note: "Public counts on 30 December 2026. Instagram and Facebook do not show a channel-wide view total publicly, so the views figure above is YouTube's."
+  },
+
   // Big 16:9 videos shown at the top of the work section.
   featured: [
     { id: "n39vFUnuOqU", title: "यमलोक के 16 नगर | Full film", note: "9-minute cinematic 3D journey through the 16 cities of Yamlok (Garuda Purana), later cut into a 10-part Shorts series.", channel: "Krishhh Tales" },

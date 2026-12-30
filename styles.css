@@ -109,16 +109,16 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:28px;border-top
 .iggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:32px;align-items:start}
 .ig{margin:0}
 .ig .instagram-media{margin:0 !important;min-width:0 !important;width:100% !important;max-width:100% !important;background:#fff !important;border:1px solid var(--line) !important;border-radius:14px !important}
-.ig-frame{width:100%;border:0;border-radius:14px;background:#fff;display:block}
+.ig-clip{position:relative;overflow:hidden;border-radius:14px;background:#000;aspect-ratio:100/119}
+.ig-clip:has(.ig-frame.square){aspect-ratio:100/100}
+.ig-frame{position:absolute;left:0;top:calc(-1 * var(--ig-head,62px));width:100%;height:calc(100% + var(--ig-head,62px) + 320px);border:0;background:#000;display:block}
 .fb-frame{width:340px;max-width:100%;height:600px;border:0;border-radius:14px;background:#000;display:block}
-.ig-frame.tall{height:679px}
-.ig-frame.square{height:585px}
 .ig figcaption{margin-top:12px}
 .ig figcaption b{display:block;font-weight:600}
 .ig figcaption span{color:var(--mut);font-size:14px}
 .ig-note{color:var(--mut);font-size:14px;margin-top:26px}
 .ig-note a{color:var(--acc)}
-@media(max-width:900px){.iggrid{grid-template-columns:minmax(0,1fr)}.ig-frame.tall{height:560px}}
+@media(max-width:900px){.iggrid{grid-template-columns:minmax(0,1fr)}}
 
 /* ---------- current job band ---------- */
 .job-band{background:linear-gradient(90deg,var(--acc),#e07b39);color:#1a1206;padding:40px 0}
@@ -128,3 +128,15 @@ footer{text-align:center;color:var(--mut);font-size:14px;padding:28px;border-top
 .job-role{margin:0;font-weight:600}
 .job-text{margin:0;font-size:17px}
 @media(max-width:900px){.job-inner{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- journey ---------- */
+.jstart{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0 0 24px;color:var(--mut);font-size:15px}
+.jstart b{color:var(--ink);font:600 20px Poppins}
+.jgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.jcell{background:var(--bg);padding:26px 22px}
+.jcell b{display:block;font:700 clamp(26px,3vw,38px) Poppins;color:var(--acc);line-height:1.15}
+.jcell span{color:var(--mut);font-size:14px}
+@media(max-width:900px){
+  .jgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .jcell{padding:20px 16px}
+}

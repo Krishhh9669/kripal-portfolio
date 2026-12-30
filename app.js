@@ -30,6 +30,13 @@
     if ($("jobtext")) $("jobtext").textContent = J.text;
   }
 
+  const JY = P.journey;
+  if (JY) {
+    if ($("j-lede")) $("j-lede").textContent = JY.lede;
+    if ($("jgrid")) $("jgrid").innerHTML = (JY.stats || []).map(s => `<div class="jcell"><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join("");
+    if ($("j-note")) $("j-note").textContent = JY.note || "";
+  }
+
   const hero = P.featured[0];
   if (hero) $("hero-media").innerHTML = vid(hero, false, true) + cap(hero.title, hero.channel);
 
