@@ -111,7 +111,7 @@ window.PORTFOLIO = {
     { id: "Df6Auy3qwaz", url: "https://www.instagram.com/p/Df6Auy3qwaz/", type: "reel", h: 1.18, account: "eschoolapp_",
       title: "Voucher Module: where the fee money actually went",
       note: "Product reel for eSchoolApp's Voucher Module: every expense - cash, bank, transfer - recorded and searchable, sitting next to fee collection." },
-    { id: "DhfnWBlJ9vc", url: "https://www.instagram.com/p/DhfnWBlJ9vc/", type: "reel", h: 1.16, account: "eschoolapp_",
+    { id: "DhfnWBlJ9vc", url: "https://www.instagram.com/p/DhfnWBlJ9vc/", type: "reel", h: 1.02, account: "eschoolapp_",
       title: "Degree hai, par teaching skill?",
       note: "Teacher-hiring reel with Dr Som Prakash: degree versus skill in the classroom, built around his book Beyond Chalk & Talk." },
     { id: "DaABVyiConw", url: "https://www.instagram.com/p/DaABVyiConw/", type: "reel", h: 0.94, account: "eschoolapp_",

@@ -4,48 +4,53 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kripal Singh Rathore | AI Video Creator & Graphic Designer</title>
-<meta name="description" content="Portfolio of Kripal Singh Rathore, Ujjain: multi-product operations and client success at MR Softwares, and AI video creator behind Krishhh Tales and eSchoolApp's reels.">
+<meta name="description" content="Portfolio of Kripal Singh Rathore, Ujjain: technical support lead for eSchoolApp at MR Softwares, automation builder, and the AI video creator behind Krishhh Tales.">
 <meta property="og:title" content="Kripal Singh Rathore | AI Video Creator & Graphic Designer">
 <meta property="og:description" content="Story-led AI videos from script to final edit, plus the operations and automations behind four software products.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Inter:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="nav">
-  <a class="brand" href="#top">Kripal<span>.</span></a>
-  <nav>
-    <a href="#work">Work</a><a href="#brand">Brand</a><a href="#instagram">Instagram</a><a href="#facebook">Facebook</a><a href="#journey">Journey</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#about">About</a><a class="cta" href="#contact">Contact</a>
+
+<header class="topbar" id="topbar">
+  <a class="mark" href="#top">Kripal<span>.</span></a>
+  <nav class="topnav">
+    <a href="#work">Work</a>
+    <a href="#brand">Brand</a>
+    <a href="#instagram">Instagram</a>
+    <a href="#facebook">Facebook</a>
+    <a href="#journey">Journey</a>
+    <a href="#about">About</a>
   </nav>
+  <a class="topcta" href="#contact">Contact</a>
 </header>
 
 <main id="top">
+
   <section class="hero">
-    <div class="hero-text">
-      <p class="kicker"><span id="jobbadge"></span><span id="locsep"></span><span id="loc"></span></p>
-      <h1 id="name"></h1>
-      <p class="role" id="role"></p>
-      <div class="hats" id="hats"></div>
-      <p class="intro" id="intro"></p>
-      <div class="btns">
-        <a class="btn primary" href="#work">Watch my work</a>
-        <a class="btn" href="#contact">Get in touch</a>
+    <div class="hero-copy">
+      <p class="hello reveal">Hello, I&rsquo;m</p>
+      <h1 class="bigname reveal" id="name"></h1>
+      <p class="role reveal" id="role"></p>
+      <p class="intro reveal" id="intro"></p>
+      <div class="hats reveal" id="hats"></div>
+      <div class="btns reveal">
+        <a class="btn solid" href="#work">Watch the work</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
       </div>
+      <p class="kicker reveal"><span class="dot"></span><span id="jobbadge"></span><span id="locsep"></span><span id="loc"></span></p>
     </div>
-    <div class="hero-media" id="hero-media"></div>
+    <div class="hero-media reveal" id="hero-media"></div>
   </section>
 
-  <section class="reach" id="reach" hidden>
-    <div class="wrap">
-      <div class="reach-head">
-        <span class="live"><i></i><span id="reach-badge">Still counting</span></span>
-        <div class="reach-total"><b id="reach-total">0</b><span id="reach-label"></span></div>
-      </div>
-      <div class="reach-grid" id="reach-grid"></div>
-      <p class="reach-note" id="reach-note"></p>
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Story films</span><b>&#9679;</b><span>AI video direction</span><b>&#9679;</b><span>Brand reels</span><b>&#9679;</b><span>Automation</span><b>&#9679;</b><span>Product operations</span><b>&#9679;</b>
+      <span>Story films</span><b>&#9679;</b><span>AI video direction</span><b>&#9679;</b><span>Brand reels</span><b>&#9679;</b><span>Automation</span><b>&#9679;</b><span>Product operations</span><b>&#9679;</b>
     </div>
-  </section>
+  </div>
 
   <section class="stats" id="stats"></section>
 
@@ -62,10 +67,11 @@
 
   <section id="work" class="band">
     <div class="wrap">
-      <h2>Story films</h2>
-      <p class="lede">Long-form cinematic AI films for my channel Krishhh Tales. Tap any video to play it here.</p>
+      <p class="num">01 / Story films</p>
+      <h2 class="sectitle">Long-form AI films</h2>
+      <p class="lede">Cinematic AI films for my channel Krishhh Tales, written and directed shot by shot. Tap any video to play it here.</p>
       <div class="featured" id="featured"></div>
-      <h3>Shorts that travelled</h3>
+      <p class="num mt">Shorts that travelled</p>
       <p class="lede">Vertical cuts, each with a hook in the first second.</p>
       <div class="rail-wrap">
         <button class="rail-btn prev" aria-label="Previous">&#8249;</button>
@@ -75,13 +81,14 @@
     </div>
   </section>
 
-  <section id="brand" class="band alt">
+  <section id="brand" class="band tint">
     <div class="wrap">
-      <h2>Brand videos for eSchoolApp</h2>
+      <p class="num">02 / Brand work</p>
+      <h2 class="sectitle">Videos for eSchoolApp</h2>
       <p class="lede">Product stories, testimonials and explainers for a school ERP used across India.</p>
       <div class="grid" id="brandgrid"></div>
       <div id="localwrap" hidden>
-        <h3>More edits</h3>
+        <p class="num mt">More edits</p>
         <div class="grid" id="localgrid"></div>
       </div>
     </div>
@@ -89,33 +96,37 @@
 
   <section id="instagram" class="band">
     <div class="wrap">
-      <h2>On Instagram</h2>
+      <p class="num">03 / Social</p>
+      <h2 class="sectitle">On Instagram</h2>
       <p class="lede">Reels and posts I wrote and edited for the product pages I run: eSchoolApp, the school ERP, and SCS, the High Court cause-list app. Tap a post to play it.</p>
       <div class="iggrid" id="iggrid"></div>
       <p class="ig-note">Posts by <a href="https://www.instagram.com/eschoolapp_/" target="_blank" rel="noopener">@eschoolapp_</a> and <a href="https://www.instagram.com/scsapp_mrs/" target="_blank" rel="noopener">@scsapp_mrs</a>.</p>
     </div>
   </section>
 
-  <section id="facebook" class="band alt">
+  <section id="facebook" class="band tint">
     <div class="wrap">
-      <h2>Facebook reels</h2>
-      <p class="lede">Campaign reels I planned, scripted and produced for the Mahesh Parmar page in 2023, played with Facebook's own embed.</p>
+      <p class="num">04 / Campaign</p>
+      <h2 class="sectitle">Facebook reels</h2>
+      <p class="lede">Campaign reels I planned, scripted and produced for the Mahesh Parmar page in 2023, played with Facebook&rsquo;s own embed.</p>
       <div class="iggrid" id="fbgrid"></div>
     </div>
   </section>
 
   <section id="journey" class="band">
     <div class="wrap">
-      <h2>The journey</h2>
+      <p class="num">05 / Journey</p>
+      <h2 class="sectitle">How far it has come</h2>
       <p class="lede" id="j-lede"></p>
       <div class="jgrid" id="jgrid"></div>
       <p class="ig-note" id="j-note"></p>
     </div>
   </section>
 
-  <section id="projects" class="band alt">
+  <section id="projects" class="band tint">
     <div class="wrap">
-      <h2>Beyond video: things I built</h2>
+      <p class="num">06 / Systems</p>
+      <h2 class="sectitle">Beyond video: things I built</h2>
       <p class="lede">At MR Softwares I run technical support and build the tools behind it. These systems are used every day by support and sales teams.</p>
       <div class="projects" id="projectgrid"></div>
     </div>
@@ -123,37 +134,40 @@
 
   <section id="process" class="band">
     <div class="wrap">
-      <h2>How I make a video</h2>
+      <p class="num">07 / Process</p>
+      <h2 class="sectitle">How I make a video</h2>
       <ol class="steps" id="steps"></ol>
-      <h3>Tools and skills</h3>
+      <p class="num mt">Tools and skills</p>
       <div class="skills" id="skills"></div>
     </div>
   </section>
 
-  <section id="about" class="band alt">
+  <section id="about" class="band tint">
     <div class="wrap">
-      <h2>About</h2>
+      <p class="num">08 / Profile</p>
+      <h2 class="sectitle">About</h2>
       <div class="about-text" id="about-text"></div>
-      <h2 class="mt">Experience</h2>
+      <p class="num mt">Experience</p>
       <div id="exp"></div>
       <div class="two mt">
         <div>
-          <h2>Education</h2>
+          <p class="num">Education</p>
           <div id="edu"></div>
         </div>
         <div>
-          <h2>Certifications</h2>
+          <p class="num">Certifications</p>
           <ul class="certs" id="certs"></ul>
         </div>
       </div>
-      <h2 class="mt">Achievements</h2>
+      <p class="num mt">Achievements</p>
       <ul class="ach" id="ach"></ul>
     </div>
   </section>
 
   <section id="contact" class="band contact">
     <div class="wrap">
-      <h2>Let's make something people can't scroll past</h2>
+      <p class="num">09 / Contact</p>
+      <h2 class="bigcta">Let&rsquo;s make something people can&rsquo;t scroll past.</h2>
       <div class="contact-list" id="contact-list"></div>
       <div class="links" id="links"></div>
     </div>
