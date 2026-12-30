@@ -89,44 +89,41 @@ window.PORTFOLIO = {
   // Instagram posts, rendered as real Instagram embeds.
   // id = the shortcode after /p/ in the URL.
   instagram: [
-    { id: "Df6Auy3qwaz", url: "https://www.instagram.com/p/Df6Auy3qwaz/", type: "reel", account: "eschoolapp_",
+    { id: "Df6Auy3qwaz", url: "https://www.instagram.com/p/Df6Auy3qwaz/", type: "reel", h: 1.18, account: "eschoolapp_",
       title: "Voucher Module: where the fee money actually went",
       note: "Product reel for eSchoolApp's Voucher Module: every expense - cash, bank, transfer - recorded and searchable, sitting next to fee collection." },
-    { id: "DhfnWBlJ9vc", url: "https://www.instagram.com/p/DhfnWBlJ9vc/", type: "reel", account: "eschoolapp_",
+    { id: "DhfnWBlJ9vc", url: "https://www.instagram.com/p/DhfnWBlJ9vc/", type: "reel", h: 1.16, account: "eschoolapp_",
       title: "Degree hai, par teaching skill?",
       note: "Teacher-hiring reel with Dr Som Prakash: degree versus skill in the classroom, built around his book Beyond Chalk & Talk." },
-    { id: "Dg2albqJRT6", url: "https://www.instagram.com/p/Dg2albqJRT6/", type: "reel", account: "eschoolapp_",
-      title: "Shadow Father | Episode 3 of 3",
-      note: "Final episode of the Shadow Father mini-series: an old report card, 34 marks, and one line that reframes the whole result." },
-    { id: "DaABVyiConw", url: "https://www.instagram.com/p/DaABVyiConw/", type: "reel", account: "eschoolapp_",
+    { id: "DaABVyiConw", url: "https://www.instagram.com/p/DaABVyiConw/", type: "reel", h: 0.94, account: "eschoolapp_",
       title: "Your ITI deserves a website",
       note: "Institute-website promo: an ITI needs more than a name online." },
-    { id: "DaACSb8gtX0", url: "https://www.instagram.com/p/DaACSb8gtX0/", type: "reel", account: "eschoolapp_",
+    { id: "DaACSb8gtX0", url: "https://www.instagram.com/p/DaACSb8gtX0/", type: "reel", h: 0.91, account: "eschoolapp_",
       title: "Simplify stock, save time, reduce losses",
       note: "Inventory and stock module reel for school stores." },
-    { id: "DetbDnvEZtw", url: "https://www.instagram.com/p/DetbDnvEZtw/", type: "post", account: "eschoolapp_",
+    { id: "DetbDnvEZtw", url: "https://www.instagram.com/p/DetbDnvEZtw/", type: "post", h: 0.91, account: "eschoolapp_",
       title: "Vijayadashami 2025",
       note: "Festival creative: conquer school management challenges with eSchoolApp." },
-    { id: "DfLqaPpD2TP", url: "https://www.instagram.com/p/DfLqaPpD2TP/", type: "reel", account: "eschoolapp_",
+    { id: "DfLqaPpD2TP", url: "https://www.instagram.com/p/DfLqaPpD2TP/", type: "reel", h: 0.91, account: "eschoolapp_",
       title: "Stop chasing fees. Start automating them.",
       note: "Fee-mandate explainer: one recurring payment authorisation, monthly auto-debit and receipts generated for parents." },
-    { id: "Dhkw8LZFBIj", url: "https://www.instagram.com/p/Dhkw8LZFBIj/", type: "reel", account: "scsapp_mrs",
+    { id: "Dhkw8LZFBIj", url: "https://www.instagram.com/p/Dhkw8LZFBIj/", type: "reel", h: 1.19, account: "scsapp_mrs",
       title: "Never miss a High Court case update",
       note: "SCSApp reel: High Court case updates and hearing reminders a day in advance on WhatsApp, email and the app." },
-    { id: "DfJFn3fCcCd", url: "https://www.instagram.com/p/DfJFn3fCcCd/", type: "reel", account: "scsapp_mrs",
+    { id: "DfJFn3fCcCd", url: "https://www.instagram.com/p/DfJFn3fCcCd/", type: "reel", h: 0.97, account: "scsapp_mrs",
       title: "One missed listing. One missed hearing.",
       note: "Cause-list reel: court room and item number for your listed matters, pushed to WhatsApp." },
-    { id: "DfEP_x0AGlB", url: "https://www.instagram.com/p/DfEP_x0AGlB/", type: "reel", account: "scsapp_mrs",
+    { id: "DfEP_x0AGlB", url: "https://www.instagram.com/p/DfEP_x0AGlB/", type: "reel", h: 0.97, account: "scsapp_mrs",
       title: "Tomorrow's cause list, without the PDF",
       note: "SCS reel: only your listed matters delivered automatically, instead of scrolling through cause-list PDFs." }
   ],
 
-  // Facebook reels, rendered with Facebook's own video plugin.
+  // Campaign reels I planned, scripted and produced for the Mahesh Parmar page in 2023.
   facebook: [
-    { id: "1128546251860315", url: "https://www.facebook.com/reel/1128546251860315/", when: "16 Nov 2023", page: "महेशपरमार अच्छा है यार",
+    { id: "1128546251860315", url: "https://www.facebook.com/reel/1128546251860315/", when: "16 Nov 2023", page: "Mahesh Parmar",
       title: "Campaign reel: मेरी विधानसभा, मेरा परिवार",
       note: "Rhyme about the assembly and the family, over a leader walking through fields." },
-    { id: "984461722635460", url: "https://www.facebook.com/reel/984461722635460/", when: "12 Nov 2023", page: "महेशपरमार अच्छा है यार",
+    { id: "984461722635460", url: "https://www.facebook.com/reel/984461722635460/", when: "12 Nov 2023", page: "Mahesh Parmar",
       title: "Campaign reel: #लहर",
       note: "A 28-second procession reel: flags, garlands and petals." }
   ],
@@ -210,6 +207,12 @@ window.PORTFOLIO = {
       title: "Event Manager",
       org: "Rahul Event · Vadodara, on-site",
       text: "On-ground event operations: participant registration, databases, accommodation and coordination on the day."
+    },
+    {
+      when: "2023",
+      title: "Political campaign content",
+      org: "Mahesh Parmar page",
+      text: "Planning, scripting and production of campaign reels."
     },
     {
       when: "Feb 2020 – Mar 2021",

@@ -68,11 +68,13 @@
   if ($("iggrid") && ig.length) {
     $("iggrid").innerHTML = ig.map(p => `
       <figure class="ig">
-        <iframe class="ig-frame ${p.type === "reel" ? "tall" : "square"}"
-                src="https://www.instagram.com/p/${esc(p.id)}/embed/captioned/"
-                title="${esc(p.title)} - Instagram ${p.type === "reel" ? "reel" : "post"} by @${esc(p.account)}"
-                loading="lazy" scrolling="no" frameborder="0" allowtransparency="true"
-                allow="encrypted-media; picture-in-picture; clipboard-write"></iframe>
+        <div class="ig-clip" style="aspect-ratio:100/${Math.round((p.h || 1.19) * 100)}">
+          <iframe class="ig-frame ${p.type === "reel" ? "tall" : "square"}"
+                  src="https://www.instagram.com/p/${esc(p.id)}/embed/"
+                  title="${esc(p.title)} - Instagram ${p.type === "reel" ? "reel" : "post"} by @${esc(p.account)}"
+                  loading="lazy" scrolling="no" frameborder="0" allowtransparency="true"
+                  allow="encrypted-media; picture-in-picture; clipboard-write"></iframe>
+        </div>
         <figcaption><b>${esc(p.title)}</b><span>${esc(p.type === "reel" ? "Reel" : "Post")} &middot; @${esc(p.account)} &middot; ${esc(p.note)}</span></figcaption>
       </figure>`).join("");
   }
@@ -87,7 +89,7 @@
                 width="340" height="600" scrolling="no" frameborder="0" allowfullscreen="true"
                 allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
                 title="${esc(p.title)}"></iframe>
-        <figcaption><b>${esc(p.title)}</b><span>Reel &middot; ${esc(p.when)} &middot; @${esc(p.page)} &middot; ${esc(p.note)}</span></figcaption>
+        <figcaption><b>${esc(p.title)}</b><span>Campaign reel for the ${esc(p.page)} page &middot; ${esc(p.when)} &middot; ${esc(p.note)}</span></figcaption>
       </figure>`).join("");
   }
 
