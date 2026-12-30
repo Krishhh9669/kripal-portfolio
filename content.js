@@ -56,10 +56,27 @@ window.PORTFOLIO = {
     { title: "Operations", text: "Four software products at MR Softwares, from support to sales and client success." }
   ],
 
+  // Reach: views read from each platform's own dashboard on 30 December 2026
+  // (Meta Business Suite > Insights > Results, "This year" 1 Jan - 30 Dec 2026, Pacific time;
+  // YouTube figure is the public channel total). Numbers keep growing: re-read and update.
+  reach: {
+    total: 6201055,
+    totalLabel: "views across Facebook, Instagram and YouTube since Krishhh Tales started on 28 Nov 2026",
+    badge: "Still counting",
+    stats: [
+      { value: "5,161,659", label: "Facebook views", platform: "Facebook" },
+      { value: "884,000", label: "Instagram views", platform: "Instagram" },
+      { value: "155,396", label: "YouTube views", platform: "YouTube" },
+      { value: "3,181,536", label: "people reached on Facebook in 30 days", platform: "Facebook" },
+      { value: "65.6K", label: "views on my best YouTube Short", platform: "YouTube" },
+      { value: "28,800+", label: "people following across all three", platform: "All" }
+    ],
+    note: "Read on 30 Dec 2026 from Meta Business Suite insights (1 Jan to 30 Dec 2026) and the YouTube channel page. The page shows a live snapshot; the real totals keep growing every day."
+  },
+
   // Journey: how far the Krishhh Tales channels have come. Every figure below was read
   // from the public channel and profile pages on 30 December 2026; re-read the same
-  // pages to update them. Views totals for Instagram and Facebook are only visible in
-  // those accounts' own insights, so they are not shown here.
+  // pages to update them. Instagram and Facebook view totals are in "reach" above.
   journey: {
     started: "28 November 2026",
     lede: "All three Krishhh Tales channels went live on 28 November 2026. Since then: 45 videos published on YouTube, 155,396 views there, and about 28,800 people following across YouTube, Instagram and Facebook.",
@@ -71,7 +88,7 @@ window.PORTFOLIO = {
       { value: "25,000+", label: "Facebook followers" },
       { value: "\u224828,800", label: "Following across all three" }
     ],
-    note: "Public counts on 30 December 2026. Instagram and Facebook do not show a channel-wide view total publicly, so the views figure above is YouTube's."
+    note: "Public counts on 30 December 2026. Instagram and Facebook view totals from their own insights are in the reach strip at the top."
   },
 
   // Big 16:9 videos shown at the top of the work section.

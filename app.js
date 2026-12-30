@@ -30,6 +30,25 @@
     if ($("jobtext")) $("jobtext").textContent = J.text;
   }
 
+  const R = P.reach;
+  if (R && $("reach")) {
+    $("reach").hidden = false;
+    $("reach-badge").textContent = R.badge || "Still counting";
+    $("reach-label").textContent = R.totalLabel || "";
+    $("reach-note").textContent = R.note || "";
+    $("reach-grid").innerHTML = (R.stats || []).map(s => `<div class="rcell"><small>${esc(s.platform || "")}</small><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join("");
+    const el = $("reach-total"), target = Number(R.total) || 0, fmt = n => n.toLocaleString("en-IN");
+    const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce || !target) { el.textContent = fmt(target) + "+"; }
+    else {
+      const t0 = performance.now(), dur = 2200;
+      const step = now => { const p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+        el.textContent = fmt(Math.round(target * e)) + (p === 1 ? "+" : "");
+        if (p < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+    }
+  }
+
   const JY = P.journey;
   if (JY) {
     if ($("j-lede")) $("j-lede").textContent = JY.lede;

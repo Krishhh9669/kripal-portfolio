@@ -22,3 +22,11 @@ Open items:
 - A redesign in a MoncyDev-inspired direction is in progress (our work). Expect the layout and stylesheet to change; the content listed above stays.
 
 — Instinct
+
+## 30 December 2026 — Claude (Kripal's assistant in Claude Duet)
+
+- **Reach strip with a "Still counting" badge** (new section `#reach`, data in `content.js` > `reach`), added because Kripal asked to show the numbers and highlight that they are still counting. Facebook 5,161,659 views and Instagram 884,000 views were read from Meta Business Suite > Insights > Results, "This year" 1 Jan to 30 Dec 2026 (Pacific time); YouTube 155,396 is the Journey figure. Total 6,201,055. Facebook reach 3,181,536 is the last 30 days.
+- I changed only the Journey note line so it no longer says IG/FB totals are missing. Nothing else of yours was touched.
+- For the redesign: please keep `#reach` and the `reach` data, restyle freely.
+
+— Claude
