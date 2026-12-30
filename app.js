@@ -1,0 +1,64 @@
+{
+  const P = window.PORTFOLIO;
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const ok = id => /^[\w-]{11}$/.test(id);
+
+  // Video card that only loads the YouTube player when tapped (fast page).
+  const vid = (v, vertical, big) => ok(v.id) ? `
+    <div class="vid ${vertical ? "v" : "h"}" data-id="${esc(v.id)}" data-v="${vertical ? 1 : 0}">
+      <img loading="lazy" alt="${esc(v.title)}" src="https://i.ytimg.com/vi/${esc(v.id)}/${big ? "maxresdefault" : "hqdefault"}.jpg"
+           onerror="if(!this.dataset.f){this.dataset.f=1;this.src='https://i.ytimg.com/vi/${esc(v.id)}/hqdefault.jpg'}">
+      <button class="play" aria-label="Play ${esc(v.title)}"><i>&#9654;</i></button>
+    </div>` : "";
+
+  const cap = (t, s) => `<div class="cap"><b>${esc(t)}</b>${s ? `<span>${esc(s)}</span>` : ""}</div>`;
+
+  $("name").textContent = P.name;
+  $("role").textContent = P.role;
+  $("intro").textContent = P.intro;
+  $("loc").textContent = P.location;
+  $("hats").innerHTML = (P.hats || []).map(h => `<span>${esc(h)}</span>`).join("");
+  $("yr").textContent = new Date().getFullYear();
+
+  const hero = P.featured[0];
+  if (hero) $("hero-media").innerHTML = vid(hero, false, true) + cap(hero.title, hero.channel);
+
+  $("stats").innerHTML = P.stats.map(s => `<div class="stat"><b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join("");
+  $("featured").innerHTML = P.featured.map(v => `<div>${vid(v, false, true)}${cap(v.title, v.note)}</div>`).join("");
+  $("shorts").innerHTML = P.shorts.map(v => `<div>${vid(v, true)}${cap(v.title, v.views)}</div>`).join("");
+  $("brandgrid").innerHTML = P.brand.map(v => `<div>${vid(v, !!v.vertical)}${cap(v.title, v.note)}</div>`).join("");
+  const lv = (P.localVideos || []).filter(v => v.file);
+  if (lv.length) {
+    $("localwrap").hidden = false;
+    $("localgrid").innerHTML = lv.map(v => `<div><div class="vid ${v.vertical ? "v" : "h"} local"><video controls preload="none" playsinline ${v.poster ? `poster="${esc(v.poster)}"` : ""} src="${esc(v.file)}"></video></div>${cap(v.title, v.note)}</div>`).join("");
+  }
+  $("projectgrid").innerHTML = (P.projects || []).map(p => `<article class="proj"><small>${esc(p.tag)}</small><b>${esc(p.name)}</b><p>${esc(p.text)}</p></article>`).join("");
+  $("steps").innerHTML = P.process.map(p => `<li><b>${esc(p.step)}</b><p>${esc(p.text)}</p></li>`).join("");
+  $("skills").innerHTML = P.skills.map(g => `<div><h4>${esc(g.group)}</h4><div class="chips">${g.items.map(i => `<span>${esc(i)}</span>`).join("")}</div></div>`).join("");
+  $("exp").innerHTML = P.experience.map(e => `<div class="job"><small>${esc(e.when)}</small><b>${esc(e.title)}</b><p>${esc(e.text)}</p></div>`).join("");
+  $("ach").innerHTML = P.achievements.map(a => `<li>${esc(a)}</li>`).join("");
+
+  const c = P.contact, items = [];
+  if (c.email) items.push(c.email.startsWith("[") ? `<span>${esc(c.email)}</span>` : `<a href="mailto:${esc(c.email)}">${esc(c.email)}</a>`);
+  if (c.phone) items.push(c.phone.startsWith("[") ? `<span>${esc(c.phone)}</span>` : `<a href="tel:${esc(c.phone.replace(/\s/g, ""))}">${esc(c.phone)}</a>`);
+  if (c.linkedin) items.push(`<a href="${esc(c.linkedin)}" target="_blank" rel="noopener">LinkedIn</a>`);
+  if (c.resume) items.push(`<a href="${esc(c.resume)}" target="_blank" rel="noopener">Resume</a>`);
+  $("contact-list").innerHTML = items.join("");
+  $("links").innerHTML = P.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} &#8599;</a>`).join("");
+
+  // Tap to play
+  document.addEventListener("click", e => {
+    const box = e.target.closest(".vid");
+    if (!box || box.querySelector("iframe")) return;
+    const id = box.dataset.id;
+    box.insertAdjacentHTML("beforeend",
+      `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1" title="YouTube video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`);
+  });
+
+  // Shorts rail arrows
+  const rail = $("shorts");
+  const step = d => rail.scrollBy({ left: d * rail.clientWidth * 0.8, behavior: "smooth" });
+  document.querySelector(".rail-btn.prev").addEventListener("click", () => step(-1));
+  document.querySelector(".rail-btn.next").addEventListener("click", () => step(1));
+}
