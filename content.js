@@ -54,14 +54,19 @@ window.PORTFOLIO = {
 
   // Brand / product videos for eSchoolApp (school ERP).
   brand: [
+    { id: "sVYsrbV8XW8", title: "Bada Hamara School: eSchoolApp song", note: "Brand jingle and lyric reel", vertical: true },
+    { id: "dLmsKW6IfLs", title: "Shadow Father | Episode 1 of 3", note: "Mini-series storytelling", vertical: true },
+    { id: "H17_VxtSCLY", title: "Shadow Father | Episode 2 of 3", note: "Mini-series storytelling", vertical: true },
+    { id: "Qi_uypqRn-E", title: "Shadow Father | Episode 3 of 3", note: "Mini-series storytelling", vertical: true },
+    { id: "S8FiMubFlsY", title: "Fee EMI for schools, full fees upfront", note: "Product promo Short", vertical: true },
+    { id: "T4lHA2YXySE", title: "eSchoolApp Smart Attendance Terminal", note: "Product promo Short", vertical: true },
+    { id: "wW8Wo0sWa8k", title: "Every student. One screen.", note: "Feature launch Short", vertical: true },
     { id: "VZNku_lpTLA", title: "10 तारीख़ हो गई। बकाया किसका?", note: "Fee-collection story Short", vertical: true },
-    { id: "3NLl1Xcojvo", title: "Listen to one parent", note: "Parent testimonial edit", vertical: true },
+    { id: "3NLl1Xcojvo", title: "Listen to one parent", note: "Parent story edit", vertical: true },
     { id: "52Hrn0ee7gA", title: "घना कोहरा, और स्कूल बस कहाँ है?", note: "Story-led product film", vertical: false },
     { id: "Q4HLPkvx-ag", title: "Same fever. Two different mornings.", note: "Emotional story ad", vertical: false },
     { id: "kRsaQUrfh0k", title: "Fees pending again? Automate fee collection", note: "Product explainer", vertical: false },
-    { id: "wW8Wo0sWa8k", title: "Every student. One screen.", note: "Feature launch Short", vertical: true },
-    { id: "4ZiU8_ZkG04", title: "Attendance: teacher app, face, thumb & RFID", note: "Feature explainer", vertical: false },
-    { id: "dLmsKW6IfLs", title: "Shadow Father | Episode 1 of 3", note: "Mini-series storytelling", vertical: true }
+    { id: "4ZiU8_ZkG04", title: "Attendance: teacher app, face, thumb & RFID", note: "Feature explainer", vertical: false }
   ],
 
   // Videos stored in this repo (folder: videos/). For files from Drive that aren't on YouTube.
