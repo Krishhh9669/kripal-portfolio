@@ -17,8 +17,9 @@ window.PORTFOLIO = {
   // Shown as chips under the name: the many hats.
   hats: ["AI video creator", "Graphic designer", "Automation builder (Apps Script, Python)", "Multi-product operations", "Marketing & growth"],
   location: "Ujjain, Madhya Pradesh, India",
+  // Hero opener. His own words, Dec 30 2026.
   intro:
-    "I manage multi-product operations and client success for four software products at MR Softwares, and I write, direct and produce story-led AI videos from script to final edit: voice, frames, motion, sound design and the hook in the first second. So I think like an operator and work like a creator.",
+    "I lead technical support for eSchoolApp, build the automations my support and sales teams use every day, and make the brand's marketing videos and images. I also run social media marketing end to end, from planning to execution.",
 
   // Long About, mirrored from my LinkedIn. One paragraph per line.
   about: [
