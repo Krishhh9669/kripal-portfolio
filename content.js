@@ -5,63 +5,63 @@
   - Add a video: copy one { ... } line inside the right list and change the id/title.
     The id is the 11-character part of the YouTube link
     (youtube.com/watch?v=THIS_PART  or  youtube.com/shorts/THIS_PART).
+  - Add an Instagram post: add a line to "instagram" with the post URL and the
+    shortcode (the part of the URL after /p/). It renders as a real embed.
   - Add an achievement: add a line to "achievements".
-  - Text in [square brackets] is a placeholder for Kripal to fill in.
   Keep facts true. Do not invent numbers, clients or awards.
   ============================================================
 */
 window.PORTFOLIO = {
   name: "Kripal Singh Rathore",
-  role: "AI Video Creator & Graphic Designer",
+  role: "Manager, Multi-Product Operations & Client Success · AI video creator",
   // Shown as chips under the name: the many hats.
-  hats: ["AI video creator", "Graphic designer", "Automation builder (Apps Script, Python)", "Technical support manager", "Marketing & growth"],
+  hats: ["AI video creator", "Graphic designer", "Automation builder (Apps Script, Python)", "Multi-product operations", "Marketing & growth"],
   location: "Ujjain, Madhya Pradesh, India",
-  // Highlighted in the hero and in its own band.
-  currentJob: {
-    title: "Technical Support Manager",
-    company: "MR Softwares",
-    product: "eSchoolApp, school ERP used across India",
-    since: "Oct 2022",
-    text: "I lead technical support for eSchoolApp, build the automations my support and sales teams use every day, and make the brand's marketing videos."
-  },
   intro:
-    "I write, direct and produce story-led AI videos from script to final edit: voice, frames, motion, sound design and the hook in the first second. I also build the automations that run a support and sales team, so I think like a creator and work like an engineer.",
+    "I manage multi-product operations and client success for four software products at MR Softwares, and I write, direct and produce story-led AI videos from script to final edit: voice, frames, motion, sound design and the hook in the first second. So I think like an operator and work like a creator.",
+
+  // Long About, mirrored from my LinkedIn. One paragraph per line.
+  about: [
+    "I manage multi-product operations and client success at MR Softwares in Ujjain, working across revenue generation, sales conversion, client operations and software delivery across multiple EdTech and SaaS products. I connect client needs with hands-on ERP implementation, process automation and coordination across sales, development and support.",
+    "My work spans eSchoolApp for school management, SCS for High Court cause lists and case information, Shramdoot for HR and payroll, and WaahApp for WhatsApp marketing and automation. I handle client demos, user training, onboarding and implementation, and stay involved in client relationships, lead generation and sales. I previously led support operations; since June 2026, my work has included revenue generation and sales conversion, working alongside the support team.",
+    "I coordinate with teams and external providers on WhatsApp Business API, payment gateways, SMS, GPS, telecalling and courier integrations. My payment-integration work includes NTT DATA Payment Services, GrayQuest and ICICI Bank. School ERP delivery also includes data migration and hands-on GPS tracker installations.",
+    "I automate practical workflows using Python, Selenium, Google Sheets and Apps Script. My projects include demo-kit dispatch and shipment tracking with Google Chat notifications, data-extraction workflows and an OpenCV face-cropping tool. I also handle day-to-day courier operations.",
+    "Beyond implementation, I plan and create content, edit images, manage social media, check websites and work with WordPress. I created and have run eSchoolApp's Instagram and Facebook presence, and created content for SCS. App testing, Google Play listings and deployment are also part of my work.",
+    "The story videos on my own channel, Krishhh Tales, are AI-assisted and I say so plainly: I research and write every script and direct every shot, then produce voice, frames, motion and sound with AI tools (Google Flow, Gemini, ElevenLabs) and cut the final edit myself.",
+    "My earlier event-operations work covered participant registration, databases, accommodation and on-ground coordination. I am pursuing an MBA alongside my work and welcome connections in software operations, ERP, customer success, sales, automation and marketing."
+  ],
 
   contact: {
-    email: "[your email]",
-    phone: "[your phone]",
-    linkedin: "", // e.g. https://www.linkedin.com/in/your-name
-    resume: ""    // link to a PDF resume, if any
+    email: "kripalsinghrathore9@gmail.com",
+    phone: "+91 96697 47184",
+    linkedin: "https://www.linkedin.com/in/kripalsrathore",
+    resume: ""    // no PDF resume yet, so the button stays hidden
   },
 
-  // Live numbers. Last checked: 30 Dec 2026 (YouTube Studio).
-  stats: [
-    { value: "5.1M+", label: "Facebook views in 30 days (30 Nov to 29 Dec 2026)", platform: "Facebook" },
-    { value: "3.1M+", label: "people reached on Facebook in the same 30 days", platform: "Facebook" },
-    { value: "24.5K+", label: "new Facebook followers in 30 days", platform: "Facebook" },
-    { value: "1.5 lakh+", label: "YouTube views on Krishhh Tales in the last 28 days", platform: "YouTube" },
-    { value: "3.9 lakh+", label: "Instagram accounts reached in one week (20 to 26 Dec 2026)", platform: "Instagram" },
-    { value: "65K+", label: "views on my best YouTube Short", platform: "YouTube" }
+  // Short summary strip under the hero. No follower or view counts on the page.
+  highlights: [
+    { title: "Krishhh Tales", text: "My own Hindi mythology and mystery channel: script, voice, frames, sound and the final cut." },
+    { title: "Shorts", text: "Vertical cuts built around a hook in the first second." },
+    { title: "Brand video", text: "Reels, promos and product films for eSchoolApp and SCS." },
+    { title: "Operations", text: "Four software products at MR Softwares, from support to sales and client success." }
   ],
-  // Numbers checked 30 Dec 2026 in YouTube Studio, Meta Business Suite and Instagram.
-  statsNote: "Krishhh Tales, my own channel, started 28 Nov 2026. Instagram: 3,527 followers, YouTube: 263 subscribers (30 Dec 2026).",
 
   // Big 16:9 videos shown at the top of the work section.
   featured: [
     { id: "n39vFUnuOqU", title: "यमलोक के 16 नगर | Full film", note: "9-minute cinematic 3D journey through the 16 cities of Yamlok (Garuda Purana), later cut into a 10-part Shorts series.", channel: "Krishhh Tales" },
-    { id: "UuWeDUq_bW0", title: "मौत के बाद के 365 दिन | गरुड़ पुराण", note: "Long-form story film. Its Shorts pulled 1 lakh+ views between them.", channel: "Krishhh Tales" }
+    { id: "UuWeDUq_bW0", title: "मौत के बाद के 365 दिन | गरुड़ पुराण", note: "Long-form story film, later cut into a series of Shorts.", channel: "Krishhh Tales" }
   ],
 
   // Vertical Shorts / Reels. Ordered best first.
   shorts: [
-    { id: "YMLHnKBndOw", title: "मौत के बाद आत्मा पहले कहाँ जाती है?", views: "65.6K views", channel: "Krishhh Tales" },
-    { id: "nm2pAArEMxo", title: "यमलोक का रास्ता: 1 साल, 16 नगर", views: "35.6K views", channel: "Krishhh Tales" },
-    { id: "kTeFuScuFSI", title: "यमराज किसके पैर धोते हैं?", views: "10.3K views", channel: "Krishhh Tales" },
-    { id: "9nXfRUXM3H8", title: "काशी में चित्रगुप्त हिसाब क्यों नहीं लिखते?", views: "6.3K views", channel: "Krishhh Tales" },
-    { id: "-6n-w491Ud8", title: "मौत के साढ़े पाँच महीने बाद क्या होता है?", views: "4.3K views", channel: "Krishhh Tales" },
-    { id: "6Vg9wVAvRCQ", title: "रावण को राम ने नहीं बाँधा था", views: "1.7K views", channel: "Krishhh Tales" },
-    { id: "loyg_IXVrks", title: "गांधारी ने कृष्ण को श्राप क्यों दिया? (puppet style)", views: "2.8K views", channel: "Krishhh Tales" },
-    { id: "G0M222sKftc", title: "अर्जुन के रथ पर हनुमान जी क्यों थे? (3D)", views: "", channel: "Krishhh Tales" }
+    { id: "YMLHnKBndOw", title: "मौत के बाद आत्मा पहले कहाँ जाती है?", channel: "Krishhh Tales" },
+    { id: "nm2pAArEMxo", title: "यमलोक का रास्ता: 1 साल, 16 नगर", channel: "Krishhh Tales" },
+    { id: "kTeFuScuFSI", title: "यमराज किसके पैर धोते हैं?", channel: "Krishhh Tales" },
+    { id: "9nXfRUXM3H8", title: "काशी में चित्रगुप्त हिसाब क्यों नहीं लिखते?", channel: "Krishhh Tales" },
+    { id: "-6n-w491Ud8", title: "मौत के साढ़े पाँच महीने बाद क्या होता है?", channel: "Krishhh Tales" },
+    { id: "6Vg9wVAvRCQ", title: "रावण को राम ने नहीं बाँधा था", channel: "Krishhh Tales" },
+    { id: "loyg_IXVrks", title: "गांधारी ने कृष्ण को श्राप क्यों दिया? (puppet style)", channel: "Krishhh Tales" },
+    { id: "G0M222sKftc", title: "अर्जुन के रथ पर हनुमान जी क्यों थे? (3D)", channel: "Krishhh Tales" }
   ],
 
   // Brand / product videos for eSchoolApp (school ERP).
@@ -73,8 +73,47 @@ window.PORTFOLIO = {
     { id: "S8FiMubFlsY", title: "Fee EMI for schools, full fees upfront", note: "Product promo Short", vertical: true },
     { id: "T4lHA2YXySE", title: "eSchoolApp Smart Attendance Terminal", note: "Product promo Short", vertical: true },
     { id: "wW8Wo0sWa8k", title: "Every student. One screen.", note: "Feature launch Short", vertical: true },
+    { id: "VZNku_lpTLA", title: "10 तारीख़ हो गई। बकाया किसका?", note: "Fee-collection story Short", vertical: true },
+    { id: "3NLl1Xcojvo", title: "Listen to one parent", note: "Parent story edit", vertical: true },
+    { id: "52Hrn0ee7gA", title: "घना कोहरा, और स्कूल बस कहाँ है?", note: "Story-led product film", vertical: false },
+    { id: "Q4HLPkvx-ag", title: "Same fever. Two different mornings.", note: "Emotional story ad", vertical: false },
     { id: "kRsaQUrfh0k", title: "Fees pending again? Automate fee collection", note: "Product explainer", vertical: false },
     { id: "4ZiU8_ZkG04", title: "Attendance: teacher app, face, thumb & RFID", note: "Feature explainer", vertical: false }
+  ],
+
+  // Instagram posts, rendered as real Instagram embeds.
+  // id = the shortcode after /p/ in the URL.
+  instagram: [
+    { id: "Df6Auy3qwaz", url: "https://www.instagram.com/p/Df6Auy3qwaz/", type: "reel", account: "eschoolapp_",
+      title: "Voucher Module: where the fee money actually went",
+      note: "Product reel for eSchoolApp's Voucher Module: every expense - cash, bank, transfer - recorded and searchable, sitting next to fee collection." },
+    { id: "DhfnWBlJ9vc", url: "https://www.instagram.com/p/DhfnWBlJ9vc/", type: "reel", account: "eschoolapp_",
+      title: "Degree hai, par teaching skill?",
+      note: "Teacher-hiring reel with Dr Som Prakash: degree versus skill in the classroom, built around his book Beyond Chalk & Talk." },
+    { id: "Dg2albqJRT6", url: "https://www.instagram.com/p/Dg2albqJRT6/", type: "reel", account: "eschoolapp_",
+      title: "Shadow Father | Episode 3 of 3",
+      note: "Final episode of the Shadow Father mini-series: an old report card, 34 marks, and one line that reframes the whole result." },
+    { id: "DaABVyiConw", url: "https://www.instagram.com/p/DaABVyiConw/", type: "reel", account: "eschoolapp_",
+      title: "Your ITI deserves a website",
+      note: "Institute-website promo: an ITI needs more than a name online." },
+    { id: "DaACSb8gtX0", url: "https://www.instagram.com/p/DaACSb8gtX0/", type: "reel", account: "eschoolapp_",
+      title: "Simplify stock, save time, reduce losses",
+      note: "Inventory and stock module reel for school stores." },
+    { id: "DetbDnvEZtw", url: "https://www.instagram.com/p/DetbDnvEZtw/", type: "post", account: "eschoolapp_",
+      title: "Vijayadashami 2025",
+      note: "Festival creative: conquer school management challenges with eSchoolApp." },
+    { id: "DfLqaPpD2TP", url: "https://www.instagram.com/p/DfLqaPpD2TP/", type: "reel", account: "eschoolapp_",
+      title: "Stop chasing fees. Start automating them.",
+      note: "Fee-mandate explainer: one recurring payment authorisation, monthly auto-debit and receipts generated for parents." },
+    { id: "Dhkw8LZFBIj", url: "https://www.instagram.com/p/Dhkw8LZFBIj/", type: "reel", account: "scsapp_mrs",
+      title: "Never miss a High Court case update",
+      note: "SCSApp reel: High Court case updates and hearing reminders a day in advance on WhatsApp, email and the app." },
+    { id: "DfJFn3fCcCd", url: "https://www.instagram.com/p/DfJFn3fCcCd/", type: "reel", account: "scsapp_mrs",
+      title: "One missed listing. One missed hearing.",
+      note: "Cause-list reel: court room and item number for your listed matters, pushed to WhatsApp." },
+    { id: "DfEP_x0AGlB", url: "https://www.instagram.com/p/DfEP_x0AGlB/", type: "reel", account: "scsapp_mrs",
+      title: "Tomorrow's cause list, without the PDF",
+      note: "SCS reel: only your listed matters delivered automatically, instead of scrolling through cause-list PDFs." }
   ],
 
   // Videos stored in this repo (folder: videos/). For files from Drive that aren't on YouTube.
@@ -108,28 +147,101 @@ window.PORTFOLIO = {
 
   skills: [
     { group: "AI video", items: ["ElevenLabs (voice, SFX, music)", "Google Flow", "Gemini", "Meta AI", "AI agent workflows", "Prompt design for consistent characters"] },
-    { group: "Design & edit", items: ["Short-form editing", "Thumbnail & poster design", "Kinetic captions", "3D / anime / paper-cut looks", "Sound design", "ffmpeg"] },
-    { group: "Content & growth", items: ["Hindi & English scripting", "Hooks & retention", "YouTube Studio", "Meta Business Suite", "Buffer scheduling", "Series planning"] },
-    { group: "Tech", items: ["Google Apps Script automation", "WhatsApp Business API", "Google Play Console", "School ERP (QA & support)"] }
+    { group: "Design & edit", items: ["Short-form editing", "Thumbnail & poster design", "Kinetic captions", "3D / anime / paper-cut looks", "Sound design", "Canva", "CapCut", "ffmpeg"] },
+    { group: "Content & growth", items: ["Hindi & English scripting", "Hooks & retention", "YouTube Studio", "Meta Business Suite", "Social Media Marketing", "Series planning"] },
+    { group: "Operations & delivery", items: ["Operations Management", "ERP implementation & training", "Team leadership", "Client onboarding & success", "Lead generation", "QA testing", "WordPress", "Google Workspace"] },
+    { group: "Tech", items: ["Google Apps Script", "Python", "Selenium", "OpenCV", "Google Sheets", "WhatsApp Business API", "Google Play Console", "School ERP (QA & support)", "PayPal integration"] },
+    { group: "Also on LinkedIn", items: ["ERP implementation project management", "Accelerated growth", "Labor and employment law", "On-air reporting"] }
   ],
 
   experience: [
-    { when: "Nov 2026 – now", title: "Creator, Krishhh Tales", text: "My own Hindi mythology and mystery story channel on YouTube, Instagram and Facebook. Every video is scripted, voiced, generated and edited by me with AI tools." },
-    { when: "Oct 2022 – now", title: "Technical Support Manager, MR Softwares (eSchoolApp)", text: "Lead technical support and QA for eSchoolApp schools across India, build support and sales automations, and make eSchoolApp's marketing videos and reels." }
+    {
+      when: "Jun 2026 – present",
+      title: "Technical Support Manager",
+      org: "MR Softwares · Ujjain, on-site",
+      points: [
+        "Revenue generation, sales conversion, lead generation and product demos across MR Softwares' software products.",
+        "Client relationships, onboarding, implementation and user training across eSchoolApp, SCS, Shramdoot and WaahApp.",
+        "Coordinate with sales, development and support on client needs, QA feedback and delivery.",
+        "Work with external providers on WhatsApp Business API, payment-gateway, SMS, GPS, telecalling and courier integrations.",
+        "Python, Selenium, Google Sheets and Apps Script for data-extraction and operations automation, including demo-kit dispatch and shipment updates, plus OpenCV image-processing workflows.",
+        "Product content planning and creation, social media, website checks and WordPress, app testing, Google Play listings and deployment."
+      ]
+    },
+    {
+      when: "Oct 2023 – May 2026",
+      title: "Team Lead",
+      org: "MR Softwares",
+      points: [
+        "Led support operations and coordinated sales, development and support work across the product line.",
+        "Lead generation, product demos, client onboarding, ERP implementation, user training and ongoing client support.",
+        "Coordinated QA testing, reported software issues and worked with the development team on fixes.",
+        "Worked with providers on WhatsApp Business API, payment-gateway, SMS, GPS, telecalling and courier integrations.",
+        "Built data-extraction and operations-automation workflows in Python, Selenium, Google Sheets and Apps Script, including demo-kit dispatch and shipment tracking."
+      ]
+    },
+    {
+      when: "Oct 2022 – Sep 2023",
+      title: "Technical Support Specialist",
+      org: "MR Softwares",
+      points: [
+        "Technical support for school ERP software and day-to-day client queries.",
+        "QA testing, issue reporting and coordination with the development team on fixes.",
+        "Supported ERP users with setup and day-to-day workflows."
+      ]
+    },
+    {
+      when: "Apr 2021 – Apr 2022",
+      title: "Event Manager",
+      org: "Rahul Event · Vadodara, on-site",
+      text: "On-ground event operations: participant registration, databases, accommodation and coordination on the day."
+    },
+    {
+      when: "Feb 2020 – Mar 2021",
+      title: "Social Media Marketing Consultant",
+      org: "Digital Mantra · Ujjain, on-site",
+      text: "Social media and online marketing for client accounts."
+    }
   ],
 
-  // Add certificates, awards, milestones here. Keep them true.
+  education: [
+    {
+      when: "Jan 2026 – 2028",
+      title: "Master of Business Administration (MBA)",
+      org: "Vikram University, Ujjain",
+      text: "In progress, alongside full-time work."
+    },
+    {
+      when: "Jan 2019 – Jan 2023",
+      title: "Bachelor of Commerce (B.Com)",
+      org: "Maharishi Mahesh Yogi Vedic Vishwavidyalaya",
+      text: "Business and commerce, studied alongside ERP implementation, operations and automation work."
+    }
+  ],
+
+  certifications: [
+    { name: "Introduction to IT Architecture", issuer: "LinkedIn", when: "Nov 2026" },
+    { name: "IT Service Management Foundations: Change Management", issuer: "LinkedIn", when: "Nov 2026" },
+    { name: "Succeeding as a First-Time Tech Manager", issuer: "LinkedIn", when: "Nov 2026" },
+    { name: "IT Service Desk: Service Management", issuer: "LinkedIn", when: "Nov 2026" },
+    { name: "Customer Success Management Fundamentals", issuer: "LinkedIn", when: "Nov 2026" },
+    { name: "Onboarding and Adoption Best Practices for Customer Success Management", issuer: "LinkedIn", when: "Nov 2026" },
+    { name: "Social Media Marketing Certification", issuer: "HubSpot Academy", when: "Nov 2026" },
+    { name: "Critical Thinking in the AI Era", issuer: "HP LIFE", when: "Jul 2026" },
+    { name: "Social Media Marketing", issuer: "HP", when: "Jul 2026" },
+    { name: "Software Testing Tutorial", issuer: "Great Learning", when: "Aug 2024" }
+  ],
+
+  // Milestones only. Keep them true.
   achievements: [
-    "Krishhh Tales reached 5.1M+ Facebook views and 24.5K+ new Facebook followers in its first 30 days.",
-    "Took Krishhh Tales from 0 to 1.5 lakh+ monthly YouTube views within about a month of starting.",
-    "Built a 10-part Shorts series (यमलोक के 16 नगर) from one long-form film.",
-    "[Add a certificate, award or milestone]"
+    "Built Krishhh Tales from a standing start into a Hindi mythology and mystery channel across YouTube, Instagram and Facebook.",
+    "Built the यमलोक के 16 नगर Shorts series from one long-form film.",
+    "Created and run eSchoolApp's Instagram and Facebook presence, writing and editing the reels and posts.",
+    "Built the support and sales automations MR Softwares uses every day: QA tracking, lead sync, missed-call alerts and demo reminders."
   ],
 
   links: [
-    { label: "MR Softwares", url: "https://mrsoftwares.in" },
     { label: "Krishhh Tales on YouTube", url: "https://www.youtube.com/@krishhhtales" },
-    { label: "Krishhh Tales on Instagram", url: "https://www.instagram.com/krishhhtales/" },
     { label: "eSchoolApp on YouTube", url: "https://www.youtube.com/@eSchoolApp" }
   ]
 };
