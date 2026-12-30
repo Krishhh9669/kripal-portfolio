@@ -69,6 +69,34 @@
   if ($("certs")) $("certs").innerHTML = (P.certifications || []).map(c => `<li><b>${esc(c.name)}</b><span>${esc(c.issuer)} &middot; ${esc(c.when)}</span></li>`).join("");
   $("ach").innerHTML = (P.achievements || []).map(a => `<li>${esc(a)}</li>`).join("");
 
+  // Credentials: certificates grouped by issuer, each issuer with a CSS monogram
+  // (initials, not anyone's logo artwork).
+  const cg = $("credgrid");
+  if (cg) {
+    const certs = P.certifications || [];
+    const order = [], byIssuer = new Map();
+    certs.forEach(c => {
+      if (!byIssuer.has(c.issuer)) { byIssuer.set(c.issuer, []); order.push(c.issuer); }
+      byIssuer.get(c.issuer).push(c);
+    });
+    order.sort((x, y) => byIssuer.get(y).length - byIssuer.get(x).length);
+    const tones = ["#f2a541", "#c8423b", "#d98e3a", "#e3c08a", "#b5643a", "#9a7a4e"];
+    const mono = s => {
+      const words = s.replace(/[^A-Za-z ]/g, "").split(/\s+/).filter(Boolean);
+      return (words.length > 1 ? words.map(w => w[0]).join("") : (words[0] || "").slice(0, 2)).slice(0, 2).toUpperCase();
+    };
+    cg.innerHTML = order.map((iss, i) => {
+      const list = byIssuer.get(iss);
+      return `<article class="issuer">
+        <header class="issuer-head">
+          <span class="imon" style="--tone:${tones[i % tones.length]}">${esc(mono(iss))}</span>
+          <div class="ihead-txt"><b>${esc(iss)}</b><span>${list.length} certificate${list.length > 1 ? "s" : ""}</span></div>
+        </header>
+        <ul>${list.map(c => `<li><b>${esc(c.name)}</b><span>${esc(c.when)}</span></li>`).join("")}</ul>
+      </article>`;
+    }).join("");
+  }
+
   // Instagram: Instagram's own embed page in an iframe - the same embed markup
   // Instagram's embed.js produces, but deterministic (no script race, no duplicates).
   const ig = P.instagram || [];
