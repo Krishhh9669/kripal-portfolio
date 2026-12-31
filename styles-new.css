@@ -2409,3 +2409,18 @@ footer b{color:var(--ink)}
 @media(max-width:900px){.li-grid{grid-template-columns:1fr}.li-card iframe{height:720px}
   .story-grid{grid-template-columns:1fr;gap:28px}.quote-grid{grid-template-columns:1fr}.field-grid{grid-template-columns:1fr}}
 #preloader{display:none}.hero .eyebrow,.hero .hello,.hero h1,.hero .role,.hero .intro,.hero .hats,.hero .btn-row,.hero .kicker,.hero-art,.hero-right{animation-play-state:running!important}
+/* light-theme fit for the sections we added */
+.story-band{background:transparent}
+.story-band>.wrap{max-width:1280px;margin:0 auto}
+.quote-card{background:#fff;border:1px solid rgba(17,12,34,.10);box-shadow:0 10px 30px rgba(17,12,34,.06)}
+.quote-card blockquote{color:#241a3a}
+.quote-card figcaption b{color:#5b21b6}
+.quote-card figcaption span{color:#6b6480}
+.quote-card:before{color:rgba(124,58,237,.25)}
+.field-card{background:#fff;border:1px solid rgba(17,12,34,.10)}
+.field-card h3{color:#5b21b6}
+.field-card p{color:#4a4459}
+.site-card{background:#fff;border:1px solid rgba(17,12,34,.10)}
+.site-card p{color:#4a4459}
+.site-card .n{color:rgba(124,58,237,.22)}
+.li-card{background:#fff;border:1px solid rgba(17,12,34,.10)}
