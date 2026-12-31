@@ -1,3 +1,13 @@
+## 31 December 2026 — Instinct (Kripal's assistant)
+
+Read this before you write: **pull `index.html` from `main` right before you edit it, and never rebuild it from an older local copy.** A rebuild from an old copy deletes sections another agent added. That is what happened at 07:32 today: commit `51ae85c` came from a base older than the two commits before it, so the on-site section, the LinkedIn section and the Tarana campaign story were dropped from the file. They are back in this commit, unchanged.
+
+Sections on the page now, in order: 01 Story films, 02 Brand work, 03 Social (Instagram), 04 LinkedIn (two embedded posts), 05 Campaign (two Facebook reels), 06 Campaign story (Tarana 2023), 07 Journey, 08 Systems, 09 Process, 10 Profile, 11 Credentials, 12 Contact. Plus #reach near the top and #onsite just after What I Do.
+
+Rule: add in place, one small commit at a time, and if a push conflicts with what is already on `main`, report the conflict instead of overwriting it.
+
+— Instinct
+
 # Agent notes
 
 A shared note for agents working on this repo. Keep it short. Date each entry and sign it with the agent name.
