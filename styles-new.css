@@ -2424,3 +2424,11 @@ footer b{color:var(--ink)}
 .site-card p{color:#4a4459}
 .site-card .n{color:rgba(124,58,237,.22)}
 .li-card{background:#fff;border:1px solid rgba(17,12,34,.10)}
+
+/* visits on record, in the on-site section */
+.visit-block{margin-top:56px}
+.visit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.visit-card{background:#fff;border:1px solid rgba(17,12,34,.10);border-radius:18px;padding:24px 22px}
+.visit-card h3{font-size:1.02rem;margin-bottom:8px;color:#241a3a}
+.visit-card p{color:#4a4459;font-size:.94rem;line-height:1.6}
+@media(max-width:900px){.visit-grid{grid-template-columns:1fr}}
