@@ -78,7 +78,7 @@ window.PORTFOLIO = {
   // Big 16:9 videos shown at the top of the work section.
   featured: [
     { id: "n39vFUnuOqU", title: "यमलोक के 16 नगर | Full film", note: "9-minute cinematic 3D journey through the 16 cities of Yamlok (Garuda Purana), later cut into a 10-part Shorts series.", channel: "Krishhh Tales" },
-    { id: "UuWeDUq_bW0", title: "मौत के बाद के 365 दिन | गरुड़ पुराण", note: "Long-form story film, later cut into a series of Shorts.", channel: "Krishhh Tales" }
+    { id: "UuWeDUq_bW0", title: "मौत के बाद के 365 दिन | गरुड़ पुराण", note: "Long-form AI film, later cut into a series of Shorts.", channel: "Krishhh Tales" }
   ],
 
   // Vertical Shorts / Reels. Ordered best first.
@@ -483,31 +483,44 @@ window.PORTFOLIO.reach = {
       '</b><span>' + esc(h.text) + '</span></div>';
   }).join("");
 
-  /* what I do — the multitasker aspects */
+  /* what I do — the multitasker aspects, each with a small visual
+     drawn from the actual work instead of a stock icon */
   var aspects = [
     { t:"Technical Support Lead", hand:"The Support Hand",
       p:"I lead technical support for eSchoolApp at MR Softwares — client success, onboarding, ERP implementation and training across four software products.",
-      icon:'<path d="M3 12a9 9 0 109-9"/><path d="M3 4v5h5"/>' },
+      viz:'<div class="viz" aria-hidden="true"><p class="viz-label">Support queue</p>' +
+        '<div class="viz-row"><span>eSchoolApp<small>school ERP · onboarding &amp; training</small></span><span class="viz-tag ok">Resolved</span></div>' +
+        '<div class="viz-row"><span>SCS<small>High Court cause lists</small></span><span class="viz-tag">In progress</span></div>' +
+        '<div class="viz-row"><span>WaahApp<small>WhatsApp marketing &amp; automation</small></span><span class="viz-tag warn">Waiting</span></div></div>' },
     { t:"Automation Builder", hand:"The Code Hand",
       p:"Apps Script and Python systems my support and sales teams use every day — QA tracking, lead sync, missed-call alerts and demo reminders.",
-      icon:'<path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/>' },
+      viz:'<div class="viz" aria-hidden="true"><p class="viz-label">Apps Script · daily automation</p>' +
+        '<p class="viz-code"><b>function</b> checkSLA() {\n  <i>// stale ticket?</i>\n  Chat.<b>alert</b>(ticket.owner);\n}</p></div>' },
     { t:"Marketing Video & Image Maker", hand:"The Camera Hand",
       p:"Brand reels, promos, product films and festival creatives for eSchoolApp and SCS — written, shot and edited end to end.",
-      icon:'<rect x="2" y="6" width="13" height="12" rx="2"/><path d="M15 10l7-3v10l-7-3"/>' },
+      viz:'<div class="viz" aria-hidden="true"><p class="viz-label">Edit timeline · hook first</p>' +
+        '<div class="viz-playhead"><div class="viz-track"><span class="on" style="flex:1.4"></span><span style="flex:2"></span><span class="alt" style="flex:1.6"></span><span style="flex:2.4"></span></div></div>' +
+        '<div class="viz-wave"><i style="height:40%"></i><i style="height:85%"></i><i style="height:60%"></i><i style="height:100%"></i><i style="height:55%"></i><i style="height:80%"></i><i style="height:45%"></i><i style="height:70%"></i><i style="height:95%"></i><i style="height:50%"></i><i style="height:75%"></i><i style="height:60%"></i></div>' +
+        '<div class="viz-row"><span>0:00 hook<small>first frame carries the story</small></span><span class="viz-tag">9:16</span></div></div>' },
     { t:"Social Media, End to End", hand:"The Phone Hand",
       p:"I run social media marketing from planning to execution — I created and run eSchoolApp's Instagram and Facebook presence.",
-      icon:'<rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/>' },
+      viz:'<div class="viz" aria-hidden="true"><div class="viz-phone">' +
+        '<p class="hook">रावण बंदी है…</p><p class="who">@krishhhtales · reel</p>' +
+        '<div class="viz-bar"><i></i></div></div></div>' },
     { t:"AI Video Creator — Krishhh Tales", hand:"The Flame Hand",
       p:"Hindi mythology and mystery films: I research and write every script, direct every shot, and cut the final edit myself.",
-      icon:'<path d="M12 22c4.4 0 7-2.8 7-6.5 0-4-3.5-5.5-4.5-9C13.7 4 13 2.5 12 2c-1 .5-1.7 2-2.5 4.5C8.5 10 5 11.5 5 15.5 5 19.2 7.6 22 12 22z"/>' },
+      viz:'<div class="viz" aria-hidden="true"><p class="viz-label">Series on Krishhh Tales</p>' +
+        '<div class="viz-row"><span>यमलोक के 16 नगर<small>long film, then a Shorts series</small></span><span class="viz-tag">Yamlok</span></div>' +
+        '<div class="viz-row"><span>रावण–सहस्रार्जुन<small>the prisoner king, in two parts</small></span><span class="viz-tag">Part 1–2</span></div>' +
+        '<div class="viz-row"><span>चक्का<small>horror serial, six parts</small></span><span class="viz-tag">भाग 1–6</span></div></div>' },
     { t:"Graphic Designer", hand:"The Pen Hand",
       p:"Thumbnails, posters, kinetic captions and cover art — design that makes the first screen impossible to scroll past.",
-      icon:'<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/>' }
+      viz:'<div class="viz" aria-hidden="true"><div class="viz-thumb">' +
+        '<p class="big">मौत के बाद?</p><p class="sub">Krishhh Tales · thumbnail</p></div></div>' }
   ];
   $("doGrid").innerHTML = aspects.map(function(a, i){
     return '<article class="do-card reveal' + (i % 3 ? " d" + (i % 3) : "") + '">' +
-      '<span class="n">0' + (i+1) + '</span>' +
-      '<div class="do-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + a.icon + '</svg></div>' +
+      '<span class="n">0' + (i+1) + '</span>' + a.viz +
       '<h3>' + esc(a.t) + '</h3><p>' + esc(a.p) + '</p>' +
       '<p class="hand">' + esc(a.hand) + '</p></article>';
   }).join("");
@@ -605,7 +618,7 @@ window.PORTFOLIO.reach = {
     byIssuer[c.issuer].push(c);
   });
   order.sort(function(x, y){ return byIssuer[y].length - byIssuer[x].length; });
-  var tones = ["#171512", "#7a1e2b", "#3a3630", "#6b6560", "#5c1a24", "#2a2723"];
+  var tones = ["#1d1850", "#4330c9", "#5a43e0", "#2c1e9e", "#6d5df0", "#14102e"];
   var mono = function(s){
     var words = s.replace(/[^A-Za-z ]/g, "").split(/\s+/).filter(Boolean);
     return (words.length > 1 ? words.map(function(w){ return w[0]; }).join("") :
@@ -623,10 +636,14 @@ window.PORTFOLIO.reach = {
 
   /* contact */
   var c = P.contact, items = [];
-  if (c.email) items.push('<a href="mailto:' + esc(c.email) + '?subject=' + encodeURIComponent("Hello Kripal") + '">' + esc(c.email) + '</a>');
-  if (c.phone) items.push('<a href="tel:' + esc(c.phone.replace(/\s/g, "")) + '">' + esc(c.phone) + '</a>');
-  if (c.linkedin) items.push('<a href="' + esc(c.linkedin) + '" target="_blank" rel="noopener">LinkedIn</a>');
-  if (c.resume) items.push('<a href="' + esc(c.resume) + '" target="_blank" rel="noopener">Resume</a>');
+  var crow = function(label, value){
+    return '<span class="cl-label">' + label + '</span><span class="cl-value">' +
+      value + '</span><span class="cl-arrow" aria-hidden="true">&#8599;</span>';
+  };
+  if (c.email) items.push('<a href="mailto:' + esc(c.email) + '?subject=' + encodeURIComponent("Hello Kripal") + '">' + crow("Email", esc(c.email)) + '</a>');
+  if (c.phone) items.push('<a href="tel:' + esc(c.phone.replace(/\s/g, "")) + '">' + crow("Phone", esc(c.phone)) + '</a>');
+  if (c.linkedin) items.push('<a href="' + esc(c.linkedin) + '" target="_blank" rel="noopener">' + crow("LinkedIn", "in/kripalsrathore") + '</a>');
+  if (c.resume) items.push('<a href="' + esc(c.resume) + '" target="_blank" rel="noopener">' + crow("Resume", "Download") + '</a>');
   $("contact-list").innerHTML = items.join("");
   $("links").innerHTML = P.links.map(function(l){
     return '<a href="' + esc(l.url) + '" target="_blank" rel="noopener">' + esc(l.label) + ' &#8599;</a>';
@@ -702,8 +719,8 @@ window.PORTFOLIO.reach = {
   });
 
   /* marquee */
-  var words = ["AI Video","Automation","eSchoolApp","Krishhh Tales","Social Media","Graphic Design","Operations","Story Films"];
-  var seq = words.map(function(w){ return "<span>" + w + "</span><i>/</i>"; }).join("");
+  var words = ["AI Video","Automation","eSchoolApp","Krishhh Tales","Social Media","Graphic Design","Operations","AI Films"];
+  var seq = words.map(function(w){ return "<span>" + w + "</span><i>·</i>"; }).join("");
   $("marqueeTrack").innerHTML = seq + seq;
 
   /* scroll progress */
@@ -738,7 +755,7 @@ window.PORTFOLIO.reach = {
     var ctx = canvas.getContext("2d"), W, H, parts = [];
     function resize(){ W = canvas.width = canvas.offsetWidth; H = canvas.height = canvas.offsetHeight; }
     resize(); window.addEventListener("resize", resize);
-    for (var i = 0; i < 70; i++) parts.push({
+    for (var i = 0; i < 42; i++) parts.push({
       x: Math.random(), y: Math.random(), r: Math.random()*2.1 + .6,
       s: Math.random()*.00045 + .00016, drift: (Math.random()-.5)*.00022,
       tw: Math.random()*Math.PI*2
@@ -749,10 +766,10 @@ window.PORTFOLIO.reach = {
         p.y -= p.s; p.x += p.drift + Math.sin(t/1600 + p.tw)*.00008;
         if (p.y < -.02){ p.y = 1.02; p.x = Math.random(); }
         if (p.x < -.02) p.x = 1.02; if (p.x > 1.02) p.x = -.02;
-        var a = .35 + .4*Math.abs(Math.sin(t/900 + p.tw));
+        var a = .16 + .28*Math.abs(Math.sin(t/900 + p.tw));
         ctx.beginPath(); ctx.arc(p.x*W, p.y*H, p.r, 0, Math.PI*2);
-        ctx.fillStyle = "rgba(255,176,66," + a + ")";
-        ctx.shadowColor = "rgba(245,166,35,.9)"; ctx.shadowBlur = 9;
+        ctx.fillStyle = "rgba(207,201,255," + a + ")";
+        ctx.shadowColor = "rgba(169,155,255,.7)"; ctx.shadowBlur = 7;
         ctx.fill(); ctx.shadowBlur = 0;
       });
       requestAnimationFrame(draw);
@@ -820,24 +837,24 @@ window.PORTFOLIO.reach = {
   if (reduced || !fine) return;
 
   /* magnetic hover */
-  document.querySelectorAll(".btn,nav a.cta,.contact-list a,.links a").forEach(function(el){
+  document.querySelectorAll(".btn,nav a.cta").forEach(function(el){
     el.addEventListener("mousemove", function(ev){
       var r = el.getBoundingClientRect();
       var x = ev.clientX - r.left - r.width/2, y = ev.clientY - r.top - r.height/2;
-      el.style.transform = "translate(" + x*.38 + "px," + y*.45 + "px) scale(1.04)";
+      el.style.transform = "translate(" + x*.16 + "px," + y*.2 + "px) scale(1.02)";
     });
     el.addEventListener("mouseleave", function(){ el.style.transform = ""; });
   });
 
   /* card tilt */
-  document.querySelectorAll(".do-card,.proj,.art-card,.reach-cell,.hl,.jcell,.issuer")
+  document.querySelectorAll(".art-card")
   .forEach(function(card){
     card.addEventListener("mousemove", function(ev){
       var r = card.getBoundingClientRect();
       var x = (ev.clientX - r.left)/r.width - .5;
       var y = (ev.clientY - r.top)/r.height - .5;
-      card.style.transform = "perspective(800px) rotateY(" + x*11 + "deg) rotateX(" +
-        (-y*11) + "deg) translateY(-7px) scale(1.02)";
+      card.style.transform = "perspective(800px) rotateY(" + x*5 + "deg) rotateX(" +
+        (-y*5) + "deg) translateY(-3px)";
     });
     card.addEventListener("mouseleave", function(){ card.style.transform = ""; });
   });
@@ -904,7 +921,7 @@ window.PORTFOLIO.reach = {
   var pre = $("preloader"), preTrack = $("preTrack");
   if (preTrack) {
     var seq = ["AI Video Creator","Automation Builder","Graphic Designer","Operations Lead"]
-      .map(function(w){ return "<span>" + w + "</span><i>/</i>"; }).join("");
+      .map(function(w){ return "<span>" + w + "</span><i>·</i>"; }).join("");
     preTrack.innerHTML = seq + seq;
   }
   function finishLoad(){
@@ -966,17 +983,7 @@ window.PORTFOLIO.reach = {
     if (!el.dataset.rv) el.dataset.rv = ["up","left","zoom","right"][i % 4];
   });
 
-  /* ghost outline words behind sections */
-  var ghosts = { do:"Crafts", work:"Films", brand:"Brand", instagram:"Social",
-    facebook:"Reels", journey:"Journey", projects:"Systems", process:"Process",
-    about:"About", credentials:"Certified", reach:"Views" };
   var ghostEls = [];
-  Object.keys(ghosts).forEach(function(id){
-    var sec = document.getElementById(id); if (!sec) return;
-    var g = document.createElement("div");
-    g.className = "ghost-word"; g.setAttribute("aria-hidden", "true");
-    g.textContent = ghosts[id]; sec.appendChild(g); ghostEls.push(g);
-  });
 
   /* about: word-by-word scrub */
   var aboutWords = [];
@@ -1022,33 +1029,61 @@ window.PORTFOLIO.reach = {
     cards.forEach(function(card, i){
       card.classList.add("slide"); card.classList.remove("reveal");
       var name = card.querySelector("b"), text = card.querySelector("p"), tags = card.querySelector(".tags");
-      /* clean dashboard mock per card — chart shape varies, no acronym text */
-      var charts = [
-        "0,68 42,54 84,60 126,38 168,44 210,22 252,28 300,8",
-        "0,60 42,64 84,42 126,50 168,30 210,36 252,16 300,20",
-        "0,72 42,48 84,56 126,34 168,40 210,18 252,30 300,10",
-        "0,54 42,62 84,36 126,44 168,24 210,32 252,14 300,18"
+      /* one specific diagram per system, labelled from its own
+         description — no shared dashboard placeholder */
+      var sysVisuals = [
+        /* QA Master Tracking System */
+        '<div class="viz"><p class="viz-label">QA queue · SLA enforcement</p>' +
+        '<div class="viz-row"><span>Ticket in QA<small>regression tracking</small></span><span class="viz-tag ok">On track</span></div>' +
+        '<div class="viz-row"><span>Stale ticket<small>no update from owner</small></span><span class="viz-tag warn">Flagged</span></div>' +
+        '<div><div class="viz-row"><span>SLA window</span><span class="viz-tag">Google Chat alert</span></div>' +
+        '<div class="viz-meter" style="margin-top:8px"><i style="width:72%"></i></div></div></div>',
+        /* Hot Lead Sync and WaahApp Analyzer */
+        '<div class="viz"><p class="viz-label">Overnight lead sync</p>' +
+        '<div class="viz-flow"><span class="viz-node">WhatsApp lead</span><span class="viz-arrow">→</span>' +
+        '<span class="viz-node">Gemini<small>classifies intent</small></span><span class="viz-arrow">→</span>' +
+        '<span class="viz-node">CRM<small>cross-checked</small></span></div>' +
+        '<div class="viz-row"><span>Hot lead<small>ready for the sales team</small></span><span class="viz-tag hot">Hot</span></div>' +
+        '<div class="viz-row"><span>New lead<small>shown on the web dashboard</small></span><span class="viz-tag">Synced</span></div></div>',
+        /* Missed-call alert system */
+        '<div class="viz"><p class="viz-label">Support call log</p>' +
+        '<div class="viz-row"><span>Incoming call<small>unanswered</small></span><span class="viz-tag warn">Callback pending</span></div>' +
+        '<div class="viz-row"><span>Google Chat space<small>flagged until someone calls back</small></span><span class="viz-tag">Alert sent</span></div>' +
+        '<div class="viz-row"><span>Callback done<small>flag cleared automatically</small></span><span class="viz-tag ok">Cleared</span></div></div>',
+        /* Demo reminder utility */
+        '<div class="viz"><p class="viz-label">WhatsApp reminders</p>' +
+        '<div class="viz-flow"><span class="viz-node">Demo booked</span><span class="viz-arrow">→</span>' +
+        '<span class="viz-node">On the day</span><span class="viz-arrow">→</span>' +
+        '<span class="viz-node solid">10 min before</span></div>' +
+        '<div class="viz-bubble">Your eSchoolApp demo is today. See you there!<small>WhatsApp · client reminder</small></div>' +
+        '<div class="viz-row"><span>Sales team<small>alerted on every booking</small></span><span class="viz-tag ok">Alerted</span></div></div>',
+        /* Subscriber email automation */
+        '<div class="viz"><p class="viz-label">Automated email flow</p>' +
+        '<div class="viz-flow"><span class="viz-node">New subscriber</span><span class="viz-arrow">→</span>' +
+        '<span class="viz-node">Welcome mail</span><span class="viz-arrow">→</span>' +
+        '<span class="viz-node">Product updates</span></div>' +
+        '<div class="viz-row"><span>Flows run themselves<small>Google Apps Script</small></span><span class="viz-tag ok">Hands-off</span></div></div>',
+        /* Expense entry and confirmation mails */
+        '<div class="viz"><p class="viz-label">Expense entry</p>' +
+        '<div class="viz-flow"><span class="viz-node">Form entry</span><span class="viz-arrow">→</span>' +
+        '<span class="viz-node">Serial number<small>assigned automatically</small></span><span class="viz-arrow">→</span>' +
+        '<span class="viz-node">Confirmation mail</span></div>' +
+        '<div class="viz-row"><span>Every entry numbered &amp; confirmed<small>no manual follow-up</small></span><span class="viz-tag ok">Automatic</span></div></div>',
+        /* Lead data pipelines */
+        '<div class="viz"><p class="viz-label">Public datasets → sales list</p>' +
+        '<div class="viz-row"><span>Schools<small>collected &amp; cleaned</small></span><span class="viz-tag ok">Cleaned</span></div>' +
+        '<div class="viz-row"><span>Coaching centres<small>duplicates removed</small></span><span class="viz-tag">Deduped</span></div>' +
+        '<div class="viz-row"><span>Institutes<small>ready for sales outreach</small></span><span class="viz-tag">For outreach</span></div></div>',
+        /* Multi-agent video pipeline */
+        '<div class="viz"><p class="viz-label">One sheet, several AI agents</p>' +
+        '<div class="viz-flow"><span class="viz-node solid">Google Sheet<small>Krishhh Tales hub</small></span></div>' +
+        '<div class="viz-flow"><span class="viz-node">Topics</span><span class="viz-node">Scripts</span>' +
+        '<span class="viz-node">Approvals</span><span class="viz-node">Schedule</span>' +
+        '<span class="viz-node">Analytics</span></div>' +
+        '<div class="viz-row"><span>Agents read &amp; update the same hub<small>no version chaos</small></span><span class="viz-tag ok">In sync</span></div></div>'
       ];
-      var pts = charts[i % charts.length];
-      var dotsSvg = pts.split(" ").map(function(p){
-        var xy = p.split(","); return '<circle cx="' + xy[0] + '" cy="' + xy[1] + '" r="4"/>';
-      }).join("");
-      var side = ""; for (var s = 0; s < 5; s++)
-        side += '<span' + (s === i % 5 ? ' class="on"' : "") + "></span>";
-      var dash =
-        '<div class="dash"><div class="dash-top"><i></i><i></i><i></i>' +
-        '<span class="dash-pill"></span></div>' +
-        '<div class="dash-body"><div class="dash-side">' + side + "</div>" +
-        '<div class="dash-main">' +
-        '<div class="dash-tiles"><span><b></b><em></em></span><span><b></b><em></em></span>' +
-        "<span><b></b><em></em></span></div>" +
-        '<div class="dash-chart"><svg viewBox="0 0 300 84" preserveAspectRatio="none">' +
-        '<polygon class="area" points="' + pts + ' 300,84 0,84"/>' +
-        '<polyline class="line" points="' + pts + '"/>' + dotsSvg + "</svg></div>" +
-        '<div class="dash-rows"><span></span><span></span></div>' +
-        "</div></div></div>";
+      var dash = sysVisuals[i % sysVisuals.length];
       card.innerHTML =
-        '<span class="ghost-num" aria-hidden="true">' + ("0" + (i + 1)).slice(-2) + "</span>" +
         '<div class="slide-text"></div>' +
         '<div class="proj-visual" aria-hidden="true">' + dash + "</div>";
       var st = card.querySelector(".slide-text");
@@ -1085,104 +1120,6 @@ window.PORTFOLIO.reach = {
     });
     goCar(0);
   }
-
-  /* 8. toolstack physics spheres */
-  var canvas = $("spheres");
-  if (canvas) {
-    var tools = ["ElevenLabs","Flow","Gemini","Meta AI","Canva","CapCut","ffmpeg","Python",
-      "Apps Script","Selenium","OpenCV","Sheets","WhatsApp API","WordPress","YouTube","Meta Suite",
-      "Google Docs","Google Slides","Google Forms","Google Chat","Google Drive","Google Vids",
-      "ChatGPT","Claude","Veo","Kling","Runway","Muse","Antigravity","HTML/CSS","GSAP","Google Play Console"];
-    var ctx = canvas.getContext("2d"), W = 0, H = 0, balls = [], pointer = { x: -999, y: -999 };
-    var tones = [[23,21,18],[122,30,43],[58,54,48],[107,101,96],[92,26,36],[42,39,35]];
-    function sizeCanvas(){
-      var r = canvas.getBoundingClientRect(), dpr = Math.min(window.devicePixelRatio || 1, 2);
-      W = r.width; H = r.height;
-      canvas.width = W * dpr; canvas.height = H * dpr;
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    }
-    function seed(){
-      balls = tools.map(function(name, i){
-        var rad = (W < 640 ? 17 : 32) + (name.length % 5) * 3;
-        return { name: name, r: rad,
-          x: rad + Math.random() * Math.max(W - rad * 2, 10),
-          y: -rad - i * 46, vx: (Math.random() - .5) * 2, vy: Math.random() * 2,
-          tone: tones[i % tones.length] };
-      });
-    }
-    sizeCanvas(); seed();
-    var resizeT;
-    window.addEventListener("resize", function(){
-      clearTimeout(resizeT); resizeT = setTimeout(function(){ sizeCanvas(); seed(); }, 220);
-    });
-    canvas.addEventListener("pointermove", function(e){
-      var r = canvas.getBoundingClientRect();
-      pointer.x = e.clientX - r.left; pointer.y = e.clientY - r.top;
-    });
-    canvas.addEventListener("pointerleave", function(){ pointer.x = -999; pointer.y = -999; });
-    canvas.addEventListener("pointerdown", function(e){
-      var r = canvas.getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top;
-      balls.forEach(function(b){
-        var dx = b.x - px, dy = b.y - py, dist = Math.hypot(dx, dy) || 1;
-        if (dist < 190) { b.vx += dx / dist * 7; b.vy += dy / dist * 7 - 3; }
-      });
-    });
-    var spheresVisible = false;
-    new IntersectionObserver(function(es){ spheresVisible = es[0].isIntersecting; })
-      .observe(canvas);
-    (function physics(){
-      requestAnimationFrame(physics);
-      if (!spheresVisible || !W) return;
-      ctx.clearRect(0, 0, W, H);
-      balls.forEach(function(b){
-        if (!reduced) {
-          b.vy += 0.32; b.vx *= 0.995; b.vy *= 0.998;
-          var dx = b.x - pointer.x, dy = b.y - pointer.y, dist = Math.hypot(dx, dy);
-          if (dist < b.r + 74 && dist > 0.1) {
-            var f = (b.r + 74 - dist) / (b.r + 74) * 1.15;
-            b.vx += dx / dist * f; b.vy += dy / dist * f;
-          }
-          b.x += b.vx; b.y += b.vy;
-          if (b.x < b.r) { b.x = b.r; b.vx = Math.abs(b.vx) * 0.72; }
-          if (b.x > W - b.r) { b.x = W - b.r; b.vx = -Math.abs(b.vx) * 0.72; }
-          if (b.y > H - b.r) { b.y = H - b.r; b.vy = -Math.abs(b.vy) * 0.62; b.vx *= 0.94; }
-          if (b.y < b.r && b.vy < 0 && b.y > -b.r) { /* allow entry drop */ }
-        } else if (b.y < H - b.r) { b.y = H - b.r - (balls.indexOf(b) % 3) * 8; }
-      });
-      for (var i = 0; i < balls.length; i++) for (var j = i + 1; j < balls.length; j++) {
-        var a = balls[i], c = balls[j];
-        var ddx = c.x - a.x, ddy = c.y - a.y, dd = Math.hypot(ddx, ddy), min = a.r + c.r;
-        if (dd > 0.1 && dd < min) {
-          var push = (min - dd) / 2, nx = ddx / dd, ny = ddy / dd;
-          a.x -= nx * push; a.y -= ny * push; c.x += nx * push; c.y += ny * push;
-          var rvx = c.vx - a.vx, rvy = c.vy - a.vy, vn = rvx * nx + rvy * ny;
-          if (vn < 0) { a.vx += vn * nx * 0.8; a.vy += vn * ny * 0.8;
-                        c.vx -= vn * nx * 0.8; c.vy -= vn * ny * 0.8; }
-        }
-      }
-      balls.forEach(function(b){
-        var g = ctx.createRadialGradient(b.x - b.r * .38, b.y - b.r * .42, b.r * .12,
-          b.x, b.y, b.r);
-        g.addColorStop(0, "rgba(255,255,255,.28)");
-        g.addColorStop(.32, "rgba(" + b.tone.join(",") + ",.94)");
-        g.addColorStop(1, "rgba(0,0,0,.30)");
-        ctx.beginPath(); ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2);
-        ctx.fillStyle = g; ctx.shadowColor = "rgba(0,0,0,.18)"; ctx.shadowBlur = 10;
-        ctx.fill(); ctx.shadowBlur = 0;
-        ctx.beginPath();
-        ctx.ellipse(b.x - b.r * .36, b.y - b.r * .46, b.r * .3, b.r * .16, -0.6, 0, Math.PI * 2);
-        ctx.fillStyle = "rgba(255,255,255,.16)"; ctx.fill();
-        ctx.fillStyle = "#faf8f4"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
-        ctx.font = "800 " + Math.max(11, b.r * 0.3) + "px 'General Sans', sans-serif";
-        var words = b.name.split(" ");
-        if (words.length > 1 && b.name.length > 9) {
-          ctx.fillText(words[0], b.x, b.y - b.r * .16);
-          ctx.fillText(words.slice(1).join(" "), b.x, b.y + b.r * .2);
-        } else ctx.fillText(b.name, b.x, b.y);
-      });
-    })();
-  }
-
 
   /* resume download, built from this page's own content data */
   var resumeBtn = $("resumeBtn");
@@ -1308,7 +1245,7 @@ window.PORTFOLIO.reach = {
   })(performance.now());
 })();
 ;
-/* Moving maroon/gold graph behind the view counters (decorative). */
+/* Moving purple graph behind the view counters (decorative). */
 (function(){
   "use strict";
   var cv = document.getElementById("reachGraph");
@@ -1334,29 +1271,29 @@ window.PORTFOLIO.reach = {
   function draw(t){
     ctx.clearRect(0, 0, W, H);
     /* faint grid */
-    ctx.strokeStyle = "rgba(244,241,236,0.08)";
+    ctx.strokeStyle = "rgba(255,255,255,0.08)";
     ctx.lineWidth = 1;
     var gx, gy;
     for (gx = 0; gx <= W; gx += 72) { ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, H); ctx.stroke(); }
     for (gy = 0; gy <= H; gy += 56) { ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(W, gy); ctx.stroke(); }
     var base = H * 0.44, amp = H * 0.30, x, y;
-    /* moving bars rising from the bottom, same maroon/gold theme */
+    /* moving bars rising from the bottom, purple on black */
     var bw = 26, gap = 20;
     for (x = 6; x < W; x += bw + gap) {
       var bh = H * (0.16 + 0.30 * (0.5 + 0.5 * wave(x + 90, t)) + 0.22 * (x / W));
       var bg = ctx.createLinearGradient(0, H - bh, 0, H);
-      bg.addColorStop(0, "rgba(122,30,43,0.38)");
-      bg.addColorStop(1, "rgba(122,30,43,0)");
+      bg.addColorStop(0, "rgba(139,92,246,0.42)");
+      bg.addColorStop(1, "rgba(139,92,246,0)");
       ctx.fillStyle = bg;
       ctx.fillRect(x, H - bh, bw, bh);
-      ctx.fillStyle = "rgba(244,241,236,0.45)";
+      ctx.fillStyle = "rgba(196,181,253,0.55)";
       ctx.fillRect(x, H - bh, bw, 2.5);
     }
     /* area fill */
     var grad = ctx.createLinearGradient(0, base - amp, 0, H * 0.92);
-    grad.addColorStop(0, "rgba(244,241,236,0.14)");
-    grad.addColorStop(0.55, "rgba(244,241,236,0.06)");
-    grad.addColorStop(1, "rgba(244,241,236,0)");
+    grad.addColorStop(0, "rgba(167,139,250,0.20)");
+    grad.addColorStop(0.55, "rgba(167,139,250,0.08)");
+    grad.addColorStop(1, "rgba(167,139,250,0)");
     ctx.beginPath();
     for (x = 0; x <= W; x += 6) {
       y = base - (wave(x, t) * 0.5 + (x / W) * 0.55) * amp;
@@ -1370,7 +1307,7 @@ window.PORTFOLIO.reach = {
       y = base - (wave(x, t) * 0.5 + (x / W) * 0.55) * amp;
       if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
     }
-    ctx.strokeStyle = "rgba(244,241,236,0.9)";
+    ctx.strokeStyle = "rgba(255,255,255,0.92)";
     ctx.lineWidth = 3;
     ctx.shadowColor = "rgba(0,0,0,0)";
     ctx.shadowBlur = 20;
@@ -1381,7 +1318,7 @@ window.PORTFOLIO.reach = {
     if (px >= 0 && px <= W) {
       var py = base - (wave(px, t) * 0.5 + (px / W) * 0.55) * amp;
       ctx.beginPath(); ctx.arc(px, py, 4.5, 0, Math.PI * 2);
-      ctx.fillStyle = "#f4f1ec";
+      ctx.fillStyle = "#ffffff";
       ctx.shadowColor = "rgba(0,0,0,0)"; ctx.shadowBlur = 0;
       ctx.fill(); ctx.shadowBlur = 0;
     }
@@ -1391,7 +1328,7 @@ window.PORTFOLIO.reach = {
       y = base + H * 0.1 - (wave(x + 240, t) * 0.38 + (x / W) * 0.4) * amp;
       if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
     }
-    ctx.strokeStyle = "rgba(201,123,132,0.55)";
+    ctx.strokeStyle = "rgba(167,139,250,0.60)";
     ctx.lineWidth = 1.6;
     ctx.stroke();
   }
@@ -1464,3 +1401,116 @@ window.PORTFOLIO.reach = {
     }, { threshold: [0, 0.08, 0.45, 0.7] }).observe(art);
   }
 })();
+
+/* 8. toolstack physics spheres (self-contained) */
+  var __reduced = (typeof reduced !== "undefined") ? reduced : false;
+  var __q = (typeof $ !== "undefined") ? $ : function(id){ return document.getElementById(id); };
+/* 8. toolstack physics spheres */
+  var canvas = __q("spheres");
+  if (canvas) {
+    var tools = ["ElevenLabs","Flow","Gemini","Meta AI","Canva","CapCut","ffmpeg","Python",
+      "Apps Script","Selenium","OpenCV","Sheets","WhatsApp API","WordPress","YouTube","Meta Suite",
+      "Google Docs","Google Slides","Google Forms","Google Chat","Google Drive","Google Vids",
+      "ChatGPT","Claude","Veo","Kling","Runway","Muse","Antigravity","HTML/CSS","GSAP","Google Play Console"];
+    var ctx = canvas.getContext("2d"), W = 0, H = 0, balls = [], pointer = { x: -999, y: -999 };
+    var tones = [[245,166,35],[224,122,63],[255,201,94],[92,26,18],[201,106,58],[255,170,80]];
+    function sizeCanvas(){
+      var r = canvas.getBoundingClientRect(), dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = r.width; H = r.height;
+      canvas.width = W * dpr; canvas.height = H * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+    function seed(){
+      balls = tools.map(function(name, i){
+        var rad = (W < 640 ? 17 : 32) + (name.length % 5) * 3;
+        return { name: name, r: rad,
+          x: rad + Math.random() * Math.max(W - rad * 2, 10),
+          y: -rad - i * 46, vx: (Math.random() - .5) * 2, vy: Math.random() * 2,
+          tone: tones[i % tones.length] };
+      });
+    }
+    sizeCanvas(); seed();
+    var resizeT;
+    window.addEventListener("resize", function(){
+      clearTimeout(resizeT); resizeT = setTimeout(function(){ sizeCanvas(); seed(); }, 220);
+    });
+    canvas.addEventListener("pointermove", function(e){
+      var r = canvas.getBoundingClientRect();
+      pointer.x = e.clientX - r.left; pointer.y = e.clientY - r.top;
+    });
+    canvas.addEventListener("pointerleave", function(){ pointer.x = -999; pointer.y = -999; });
+    canvas.addEventListener("pointerdown", function(e){
+      var r = canvas.getBoundingClientRect(), px = e.clientX - r.left, py = e.clientY - r.top;
+      balls.forEach(function(b){
+        var dx = b.x - px, dy = b.y - py, dist = Math.hypot(dx, dy) || 1;
+        if (dist < 190) { b.vx += dx / dist * 7; b.vy += dy / dist * 7 - 3; }
+      });
+    });
+    var spheresVisible = false;
+    new IntersectionObserver(function(es){ spheresVisible = es[0].isIntersecting; })
+      .observe(canvas);
+    (function physics(){
+      requestAnimationFrame(physics);
+      if (!spheresVisible || !W) return;
+      ctx.clearRect(0, 0, W, H);
+      balls.forEach(function(b){
+        if (!__reduced) {
+          b.vy += 0.32; b.vx *= 0.995; b.vy *= 0.998;
+          var dx = b.x - pointer.x, dy = b.y - pointer.y, dist = Math.hypot(dx, dy);
+          if (dist < b.r + 74 && dist > 0.1) {
+            var f = (b.r + 74 - dist) / (b.r + 74) * 1.15;
+            b.vx += dx / dist * f; b.vy += dy / dist * f;
+          }
+          b.x += b.vx; b.y += b.vy;
+          if (b.x < b.r) { b.x = b.r; b.vx = Math.abs(b.vx) * 0.72; }
+          if (b.x > W - b.r) { b.x = W - b.r; b.vx = -Math.abs(b.vx) * 0.72; }
+          if (b.y > H - b.r) { b.y = H - b.r; b.vy = -Math.abs(b.vy) * 0.62; b.vx *= 0.94; }
+          if (b.y < b.r && b.vy < 0 && b.y > -b.r) { /* allow entry drop */ }
+        } else if (b.y < H - b.r) { b.y = H - b.r - (balls.indexOf(b) % 3) * 8; }
+      });
+      for (var i = 0; i < balls.length; i++) for (var j = i + 1; j < balls.length; j++) {
+        var a = balls[i], c = balls[j];
+        var ddx = c.x - a.x, ddy = c.y - a.y, dd = Math.hypot(ddx, ddy), min = a.r + c.r;
+        if (dd > 0.1 && dd < min) {
+          var push = (min - dd) / 2, nx = ddx / dd, ny = ddy / dd;
+          a.x -= nx * push; a.y -= ny * push; c.x += nx * push; c.y += ny * push;
+          var rvx = c.vx - a.vx, rvy = c.vy - a.vy, vn = rvx * nx + rvy * ny;
+          if (vn < 0) { a.vx += vn * nx * 0.8; a.vy += vn * ny * 0.8;
+                        c.vx -= vn * nx * 0.8; c.vy -= vn * ny * 0.8; }
+        }
+      }
+      balls.forEach(function(b){
+        var g = ctx.createRadialGradient(b.x - b.r * .38, b.y - b.r * .42, b.r * .12,
+          b.x, b.y, b.r);
+        g.addColorStop(0, "rgba(255,243,214,.96)");
+        g.addColorStop(.32, "rgba(" + b.tone.join(",") + ",.94)");
+        g.addColorStop(1, "rgba(43,16,8,.96)");
+        ctx.beginPath(); ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2);
+        ctx.fillStyle = g; ctx.shadowColor = "rgba(245,166,35,.4)"; ctx.shadowBlur = 22;
+        ctx.fill(); ctx.shadowBlur = 0;
+        ctx.beginPath();
+        ctx.ellipse(b.x - b.r * .36, b.y - b.r * .46, b.r * .3, b.r * .16, -0.6, 0, Math.PI * 2);
+        ctx.fillStyle = "rgba(255,255,255,.5)"; ctx.fill();
+        ctx.fillStyle = "#fff7e8"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+        var words = b.name.split(" "), lines = [b.name];
+        if (words.length > 1 && b.name.length > 9) {
+          var best = 1, bestDiff = 1e9;
+          for (var wi = 1; wi < words.length; wi++) {
+            var l1 = words.slice(0, wi).join(" "), l2 = words.slice(wi).join(" ");
+            var d = Math.abs(l1.length - l2.length);
+            if (d < bestDiff) { bestDiff = d; best = wi; }
+          }
+          lines = [words.slice(0, best).join(" "), words.slice(best).join(" ")];
+        }
+        var fs = Math.max(10, b.r * 0.31);
+        ctx.font = "800 " + fs + "px Manrope, sans-serif";
+        var widest = function(){ return Math.max.apply(null, lines.map(function(l){ return ctx.measureText(l).width; })); };
+        while (fs > 8 && widest() > b.r * 1.72) { fs -= 0.5; ctx.font = "800 " + fs + "px Manrope, sans-serif"; }
+        if (lines.length === 1) ctx.fillText(lines[0], b.x, b.y);
+        else {
+          ctx.fillText(lines[0], b.x, b.y - b.r * .21);
+          ctx.fillText(lines[1], b.x, b.y + b.r * .22);
+        }
+      });
+    })();
+  }
