@@ -2107,6 +2107,257 @@ footer{font-size:.9rem}
   .car-count{white-space:nowrap}
 }
 
+/* ============================================================
+   v16 — back to the white + purple theme (the v13 palette the
+   user preferred): white hero and light sections, deep violet
+   (#6d28d9) accents, flat black used sparingly (reach band,
+   Instagram, process, contact). The v15 de-genericised elements
+   — editorial rows, work-specific vignettes, tool index, ruled
+   contact rows — stay exactly as they are; only the GrayQuest
+   indigo/lavender-navy colour layer is replaced. Hero hook,
+   purple dress and all content unchanged.
+   ============================================================ */
+:root{
+  --indigo:#6d28d9; --indigo-deep:#5b21b6; --indigo-dark:#4c1d95;
+  --navy:#0a0a0f; --near-black:#0a0a0f;
+  --lav:#f4f2fa; --lav-2:#ede9fe; --lav-3:#ddd6fe; --lav-ink:#4b4757;
+  --bg:#ffffff; --bg2:var(--lav); --panel:#ffffff; --panel2:#ffffff;
+  --ink:#0a0a0f; --muted:#4b4757; --faint:#6f6a7d;
+  --amber:#6d28d9; --gold:#6d28d9; --copper:#6d28d9; --maroon:#5b21b6;
+  --line:rgba(10,10,15,.16); --line2:rgba(10,10,15,.10);
+  --hair:rgba(10,10,15,.13); --hair-dark:rgba(255,255,255,.14);
+  --card-shadow:0 10px 28px rgba(10,10,15,.07);
+  --card-shadow-hover:0 16px 36px rgba(10,10,15,.11);
+}
+body{background:#ffffff;color:var(--ink)}
+::selection{background:#6d28d9;color:#ffffff}
+#progress{background:#6d28d9}
+
+/* black bands: flat black, violet accent */
+section.tint,.reach-band,.contact{
+  --bg:#0a0a0f; --bg2:#12121a; --panel:#14141c; --panel2:#1a1a24;
+  --ink:#ffffff; --muted:#c9c4d6; --faint:#9a94ad;
+  --amber:#a78bfa; --gold:#a78bfa; --copper:#a78bfa;
+  --line:rgba(255,255,255,.18); --line2:rgba(255,255,255,.11);
+  background:#0a0a0f;color:#ffffff}
+/* light bands stay light */
+#work,#journey,#credentials{
+  --bg:var(--lav); --bg2:#ffffff; --panel:#ffffff; --panel2:#ffffff;
+  --ink:#0a0a0f; --muted:#4b4757; --faint:#6f6a7d;
+  --amber:#6d28d9; --gold:#6d28d9; --copper:#6d28d9;
+  --line:rgba(10,10,15,.16); --line2:rgba(10,10,15,.10);
+  background:var(--lav);color:var(--ink)}
+#journey{background:#ffffff}
+
+/* nav + fixed controls: purple, black on hover */
+nav{background:rgba(255,255,255,.88)}
+nav.scrolled{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line2);
+  box-shadow:none}
+nav .brand{color:var(--ink)}
+nav .brand span{color:#6d28d9}
+.nav-mail:hover{color:#6d28d9}
+nav a.link{color:var(--muted)}
+nav a.link:hover,nav a.link.active{color:var(--ink);background:rgba(10,10,15,.05)}
+nav a.cta{background:#6d28d9;color:#ffffff}
+nav a.cta:hover{background:#0a0a0f;color:#ffffff}
+.fixed-socials a{color:var(--muted);box-shadow:0 4px 14px rgba(10,10,15,.07)}
+.fixed-socials a:hover{background:#6d28d9;border-color:#6d28d9;color:#ffffff}
+.fixed-cta{background:#6d28d9;color:#ffffff;box-shadow:0 10px 24px rgba(109,40,217,.30)}
+.fixed-cta:hover{background:#0a0a0f;box-shadow:0 12px 26px rgba(10,10,15,.25)}
+
+/* preloader: white, black type, purple progress */
+#preloader{background:#ffffff}
+.pre-pill{color:var(--ink)}
+.pre-pill .pre-pct{color:#6d28d9}
+.pre-pill i{background:#6d28d9}
+#preloader.welcome .pre-pill{background:transparent;color:var(--ink)}
+
+/* hero — white again, black type, purple accent, lavender disc */
+.hero{background:#ffffff;color:var(--ink)}
+.hero::before{background:repeating-linear-gradient(90deg,rgba(10,10,15,.045) 0 1px,transparent 1px 25%)}
+.hero-art::before{background:#ede9fe}
+.ring circle{stroke:rgba(109,40,217,.38)}
+.hero .eyebrow{background:none;color:#6d28d9}
+.hero .eyebrow::before{background:#6d28d9}
+.hero .hello,.hero .iam{color:var(--muted)}
+.hero h1{color:var(--ink)}
+.hero h1 .gold{color:#6d28d9}
+.hero .intro{color:var(--muted)}
+.rotator{color:#6d28d9}
+.role{color:var(--ink)}
+.hats span{color:var(--muted)}
+.hats span:not(:last-child)::after{color:rgba(109,40,217,.55)}
+.kicker{color:var(--muted)}
+.kicker .dot{background:#6d28d9;box-shadow:none}
+.portrait figcaption{color:var(--ink)}
+.portrait figcaption span{color:#6d28d9}
+.portrait-clip img{filter:drop-shadow(0 24px 30px rgba(10,10,15,.20))}
+#heroArt.hook-armed:not(.multi-on) .hero-normal{
+  filter:drop-shadow(0 24px 30px rgba(10,10,15,.20))}
+#heroArt.hook-armed:not(.multi-on) .hero-multi,
+#heroArt.multi-on .hero-normal{
+  filter:brightness(1.15) blur(2px) drop-shadow(0 24px 30px rgba(10,10,15,.20))}
+.hook-flash{background:radial-gradient(circle,rgba(255,255,255,.9),
+  rgba(109,40,217,.14) 55%,transparent 72%)}
+.hook-flash::after{border:1.5px solid rgba(109,40,217,.5)}
+.chip{background:#ffffff;border:1px solid var(--line2);color:var(--ink);
+  box-shadow:0 8px 20px rgba(10,10,15,.09)}
+.chip::before{background:#6d28d9}
+.scroll-hint{color:var(--faint)}
+.scroll-hint::after{background:rgba(10,10,15,.35)}
+
+/* buttons: purple primary, outlined ghost, black sweep */
+.btn.primary{background:#6d28d9;color:#ffffff;box-shadow:0 10px 24px rgba(109,40,217,.26)}
+.btn.primary:hover{box-shadow:0 14px 30px rgba(109,40,217,.34)}
+.btn::before{background:#0a0a0f}
+.btn.ghost{border:1.5px solid var(--line);color:var(--ink);background:transparent}
+.btn.ghost::before{background:#6d28d9}
+.btn.ghost:hover{border-color:#6d28d9;color:#ffffff}
+.hero .btn.primary{background:#6d28d9;color:#ffffff;box-shadow:0 10px 24px rgba(109,40,217,.26)}
+.hero .btn.primary::before{background:#0a0a0f}
+.hero .btn.primary:hover{color:#ffffff}
+.hero .btn.ghost{background:transparent;border:1.5px solid var(--line);color:var(--ink)}
+.hero .btn.ghost::before{background:#6d28d9}
+.hero .btn.ghost:hover{border-color:#6d28d9;color:#ffffff}
+
+/* section labels + headings */
+.eyebrow,.num{color:#5b21b6}
+.eyebrow::before{background:#6d28d9}
+section.tint .num,.reach-band .num,.contact .num{color:#a78bfa}
+#work .num,#journey .num,#credentials .num{color:#5b21b6}
+.sec-head h2{color:var(--ink)}
+.sec-head h2 em{color:#6d28d9}
+section.tint .sec-head h2,.contact h2{color:#ffffff}
+section.tint .sec-head h2 em,.contact h2 em{color:#a78bfa}
+#work .sec-head h2,#journey .sec-head h2,#credentials .sec-head h2{color:var(--ink)}
+#work .sec-head h2 em,#journey .sec-head h2 em,#credentials .sec-head h2 em{color:#6d28d9}
+.sub-head h3{color:var(--ink)}
+section.tint .sub-head h3{color:#ffffff}
+#work .sub-head h3,#journey .sub-head h3,#credentials .sub-head h3{color:var(--ink)}
+
+/* marquee: quiet white strip */
+.marquee{background:#ffffff;border-bottom:1px solid var(--hair)}
+.marquee span{color:var(--ink)}
+.marquee i{color:#6d28d9}
+
+/* reach: black band, violet graph accents */
+.badge{color:#ddd6fe}
+.badge .dot{background:#a78bfa}
+.reach-cell{border-top:1px solid rgba(167,139,250,.35)}
+.reach-cell:hover{border-color:#a78bfa}
+
+/* job band: flat deep violet */
+.job-band{background:#5b21b6;color:#ffffff}
+.job-inner small{color:#ddd6fe}
+.job-inner h2{color:#ffffff}
+.job-role{color:rgba(255,255,255,.72)}
+.job-text{color:#ffffff}
+
+/* ruled columns + vignettes, recoloured */
+.hl{border-top:2px solid #6d28d9}
+.hl:hover{border-color:#4c1d95}
+.hl b{color:var(--ink)}
+.do-card:hover{border-color:#6d28d9}
+.do-card h3{color:var(--ink)}
+.do-card .hand{color:#6d28d9}
+.viz{background:#f7f5fc;border:1px solid var(--hair)}
+.viz-row{color:var(--ink)}
+.viz-tag{background:#ede9fe;color:#5b21b6}
+.viz-tag.hot{background:#6d28d9;color:#ffffff}
+.viz-code{color:#33303d}
+.viz-code b{color:#5b21b6}
+.viz-code i{color:#8a8496}
+.viz-track span{background:#ddd6fe}
+.viz-track span.on{background:#6d28d9}
+.viz-track span.alt{background:#c4b5fd}
+.viz-wave i{background:#d6cdf5}
+.viz-playhead::after{background:#4c1d95}
+.viz-phone{background:#0a0a0f}
+.viz-phone .who{color:#ddd6fe}
+.viz-thumb{background:linear-gradient(150deg,#6d28d9 0%,#4c1d95 100%)}
+.viz-thumb .sub{color:#ddd6fe}
+.viz-node{color:var(--ink)}
+.viz-node.solid{background:#6d28d9;border-color:#6d28d9;color:#ffffff}
+.viz-node.solid small{color:#ddd6fe}
+.viz-arrow{color:#6d28d9}
+.viz-bubble{color:var(--ink)}
+.viz-meter{background:#ede9fe}
+.viz-meter i{background:#6d28d9}
+
+/* video + artwork + embeds */
+.vid{box-shadow:0 8px 24px rgba(10,10,15,.10)}
+.vid .play{box-shadow:0 8px 20px rgba(10,10,15,.22)}
+.vid .play i{color:#0a0a0f}
+.vid:hover .play{background:#6d28d9}
+.vid:hover .play i{color:#ffffff}
+.cap b{color:var(--ink)}
+.art-card h3{color:var(--ink)}
+figure.ig{border:1px solid var(--line2);box-shadow:none}
+figure.ig figcaption b{color:var(--ink)}
+#instagram figure.ig{background:#14141c;border:1px solid rgba(255,255,255,.11)}
+#instagram figure.ig figcaption b{color:#ffffff}
+figure.ig figcaption a,.embed-note a{color:#6d28d9}
+#instagram figure.ig figcaption a,#instagram .embed-note a{color:#a78bfa}
+
+/* journey ruled numerals */
+.jcell{border-top:2px solid #6d28d9}
+.jcell b{color:var(--ink)}
+
+/* systems carousel */
+.proj.slide b{color:var(--ink)}
+.tags span{color:#5b21b6}
+.proj-visual{background:var(--lav);border:1px solid var(--hair)}
+.proj-visual .viz{background:#ffffff;box-shadow:0 12px 30px rgba(10,10,15,.08)}
+.car-btn{border:1px solid var(--hair);color:var(--ink);box-shadow:none}
+.car-btn:hover{background:#0a0a0f;color:#ffffff}
+.car-dots button{background:#ddd6fe}
+.car-dots button.on{background:#6d28d9}
+
+/* process + skills + tool index on black */
+.steps li:hover{border-color:#a78bfa}
+.steps li::before{color:#a78bfa}
+.steps b{color:#ffffff}
+.skill-panel.open .plus{background:#6d28d9;border-color:#6d28d9;color:#ffffff}
+.chips span{color:#ede9fe}
+.chips span:not(:last-child)::after{color:#9a94ad}
+.toolstack-head h3{color:#ffffff}
+.tool-group h4{color:#a78bfa}
+.tool-group li{color:#ffffff}
+
+/* about / experience / achievements / credentials */
+.job b{color:var(--ink)}
+.job .org{color:#6d28d9}
+#exp::after{background:#6d28d9}
+.tl-marker{background:#6d28d9;box-shadow:0 0 0 5px #ffffff}
+#exp .job small{color:var(--ink)}
+.ach li::before{background:#6d28d9}
+.issuer-head b{color:var(--ink)}
+
+/* contact on black: ruled rows, purple form accents */
+.contact .ring circle{stroke:rgba(255,255,255,.3)}
+.contact-list .cl-label,.contact-list .cl-arrow{color:#a78bfa}
+.links a{color:#ddd6fe;text-decoration-color:rgba(167,139,250,.45)}
+.links a:hover{color:#ffffff;text-decoration-color:#a78bfa}
+.email-form{background:#14141c;border:1px solid rgba(167,139,250,.20)}
+.email-form input,.email-form textarea{background:#0a0a0f;
+  border:1px solid rgba(255,255,255,.16)}
+.email-form input:focus,.email-form textarea:focus{border-color:#a78bfa;
+  box-shadow:0 0 0 3px rgba(167,139,250,.22)}
+.contact .btn.primary{background:#6d28d9;color:#ffffff;box-shadow:none}
+.contact .btn.primary::before{background:#ffffff}
+.contact .btn.primary:hover{color:#0a0a0f}
+.contact .btn.ghost{background:transparent;border:1.5px solid rgba(255,255,255,.45);color:#ffffff}
+.contact .btn.ghost::before{background:#ffffff}
+.contact .btn.ghost:hover{border-color:#ffffff;color:#0a0a0f}
+.ef-status{color:#a78bfa}
+.ef-fallback a{color:#a78bfa}
+
+/* footer */
+footer{background:#ffffff;border-top:1px solid var(--line2);color:var(--faint)}
+footer b{color:var(--ink)}
+.foot-meta b{color:#6d28d9}
+#toTop{background:#ffffff;border:1px solid var(--line);color:var(--muted);box-shadow:none}
+#toTop:hover{background:#6d28d9;color:#ffffff;border-color:#6d28d9}
 
 /* on-site field work */
 .site-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
