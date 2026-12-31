@@ -503,6 +503,19 @@ nav a.link.active{color:var(--gold);background:rgba(245,166,35,.14)}
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   html{scroll-behavior:auto}
 }
+
+/* on-site field work */
+.site-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.site-card{position:relative;background:linear-gradient(165deg,var(--panel2),var(--panel) 65%);
+  border:1px solid var(--line2);border-radius:var(--radius);padding:30px 26px;
+  transition:transform .35s,border-color .35s}
+.site-card:hover{transform:translateY(-6px);border-color:var(--line)}
+.site-card .n{position:absolute;top:18px;right:22px;font-family:"Cinzel",serif;
+  color:rgba(245,166,35,.3);font-weight:800}
+.site-card h3{font-size:1.16rem;margin-bottom:10px;padding-right:34px}
+.site-card p{color:var(--muted);font-size:.95rem}
+@media(max-width:900px){.site-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.site-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -634,6 +647,38 @@ nav a.link.active{color:var(--gold);background:rgba(245,166,35,.14)}
     <p>Six crafts, one creator — the portrait above is not a metaphor, it is my working week.</p>
   </div>
   <div class="do-grid" id="doGrid"></div>
+</section>
+
+<section id="onsite">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">On site</span>
+      <h2>On site, <em>not on a call</em></h2>
+      <p>A large part of this job is not at a desk. I go to client sites myself, schools and now hospitals, and do the onboarding in person: setting the system up with their own data, training the staff who will run it, taking them live, and staying through the first working days. The counter and the ward are where the software either works or it doesn&rsquo;t.</p>
+    </div>
+    <div class="site-grid">
+      <article class="site-card reveal">
+        <span class="n">01</span>
+        <h3>Implementation</h3>
+        <p>Set up on site with the client&rsquo;s own data: migration, configuration and the integrations the site depends on.</p>
+      </article>
+      <article class="site-card reveal d1">
+        <span class="n">02</span>
+        <h3>Staff training</h3>
+        <p>Training the people who will use it every day, at their own desk, until they can run it without me.</p>
+      </article>
+      <article class="site-card reveal d2">
+        <span class="n">03</span>
+        <h3>Go-live</h3>
+        <p>The day the live work moves onto the system, with me there while it happens.</p>
+      </article>
+      <article class="site-card reveal d3">
+        <span class="n">04</span>
+        <h3>First working days</h3>
+        <p>Staying on after go-live, fixing what only shows up once real work starts running through it.</p>
+      </article>
+    </div>
+  </div>
 </section>
 
 <section id="work" class="tint"><div class="wrap">
