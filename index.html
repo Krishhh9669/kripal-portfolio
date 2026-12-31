@@ -739,11 +739,11 @@ section>.embed-note,section>.num,section>.toolstack{position:relative;z-index:1}
 .toolstack-title{position:absolute;inset:0;display:grid;place-items:center;text-align:center;
   font-size:clamp(2.4rem,7.5vw,5.6rem);font-weight:800;letter-spacing:.06em;color:transparent;
   -webkit-text-stroke:1.5px rgba(255,201,94,.34);pointer-events:none;padding:0 12px}
-#spheres{display:block;width:100%;height:430px;touch-action:pan-y;cursor:grab}
+#spheres{display:block;width:100%;height:500px;touch-action:pan-y;cursor:grab}
 #spheres:active{cursor:grabbing}
 .toolstack-hint{position:absolute;right:18px;bottom:14px;color:var(--faint);font-size:.78rem;
   font-weight:700;letter-spacing:.16em;text-transform:uppercase;pointer-events:none}
-@media(max-width:640px){#spheres{height:350px}}
+@media(max-width:640px){#spheres{height:430px}}
 
 /* --- 6. career timeline: central line, travelling glow marker --- */
 #exp{position:relative;padding-left:0}
@@ -2193,7 +2193,9 @@ window.PORTFOLIO.reach = {
   var canvas = $("spheres");
   if (canvas) {
     var tools = ["ElevenLabs","Flow","Gemini","Meta AI","Canva","CapCut","ffmpeg","Python",
-      "Apps Script","Selenium","OpenCV","Sheets","WhatsApp API","WordPress","YouTube","Meta Suite"];
+      "Apps Script","Selenium","OpenCV","Sheets","WhatsApp API","WordPress","YouTube","Meta Suite",
+      "Google Docs","Google Slides","Google Forms","Google Chat","Google Drive","Google Vids",
+      "ChatGPT","Claude","Veo","Kling","Runway","Muse","Antigravity","HTML/CSS","GSAP","Google Play Console"];
     var ctx = canvas.getContext("2d"), W = 0, H = 0, balls = [], pointer = { x: -999, y: -999 };
     var tones = [[245,166,35],[224,122,63],[255,201,94],[92,26,18],[201,106,58],[255,170,80]];
     function sizeCanvas(){
@@ -2204,7 +2206,7 @@ window.PORTFOLIO.reach = {
     }
     function seed(){
       balls = tools.map(function(name, i){
-        var rad = (W < 640 ? 34 : 46) + (name.length % 5) * 5;
+        var rad = (W < 640 ? 22 : 32) + (name.length % 5) * 4;
         return { name: name, r: rad,
           x: rad + Math.random() * Math.max(W - rad * 2, 10),
           y: -rad - i * 46, vx: (Math.random() - .5) * 2, vy: Math.random() * 2,
@@ -2274,12 +2276,25 @@ window.PORTFOLIO.reach = {
         ctx.ellipse(b.x - b.r * .36, b.y - b.r * .46, b.r * .3, b.r * .16, -0.6, 0, Math.PI * 2);
         ctx.fillStyle = "rgba(255,255,255,.5)"; ctx.fill();
         ctx.fillStyle = "#fff7e8"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
-        ctx.font = "800 " + Math.max(11, b.r * 0.3) + "px Manrope, sans-serif";
-        var words = b.name.split(" ");
+        var words = b.name.split(" "), lines = [b.name];
         if (words.length > 1 && b.name.length > 9) {
-          ctx.fillText(words[0], b.x, b.y - b.r * .16);
-          ctx.fillText(words.slice(1).join(" "), b.x, b.y + b.r * .2);
-        } else ctx.fillText(b.name, b.x, b.y);
+          var best = 1, bestDiff = 1e9;
+          for (var wi = 1; wi < words.length; wi++) {
+            var l1 = words.slice(0, wi).join(" "), l2 = words.slice(wi).join(" ");
+            var d = Math.abs(l1.length - l2.length);
+            if (d < bestDiff) { bestDiff = d; best = wi; }
+          }
+          lines = [words.slice(0, best).join(" "), words.slice(best).join(" ")];
+        }
+        var fs = Math.max(10, b.r * 0.31);
+        ctx.font = "800 " + fs + "px Manrope, sans-serif";
+        var widest = function(){ return Math.max.apply(null, lines.map(function(l){ return ctx.measureText(l).width; })); };
+        while (fs > 8 && widest() > b.r * 1.72) { fs -= 0.5; ctx.font = "800 " + fs + "px Manrope, sans-serif"; }
+        if (lines.length === 1) ctx.fillText(lines[0], b.x, b.y);
+        else {
+          ctx.fillText(lines[0], b.x, b.y - b.r * .21);
+          ctx.fillText(lines[1], b.x, b.y + b.r * .22);
+        }
       });
     })();
   }
