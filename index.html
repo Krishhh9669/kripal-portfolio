@@ -939,6 +939,23 @@ section{overflow-x:clip}
   .li-card iframe{height:720px}
   .story-grid{grid-template-columns:1fr;gap:28px}
 }
+
+/* testimonials */
+.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:8px}
+.quote-card{margin:0;background:linear-gradient(165deg,var(--panel2),var(--panel) 65%);border:1px solid var(--line2);
+  border-radius:var(--radius);padding:30px 28px;position:relative}
+.quote-card:before{content:"\201C";position:absolute;top:2px;left:20px;font-family:"Cinzel",serif;font-size:3.4rem;
+  color:rgba(245,166,35,.28);line-height:1}
+.quote-card blockquote{margin:14px 0 20px;color:var(--ink);font-size:1rem;line-height:1.72}
+.quote-card figcaption b{display:block;font-family:"Cinzel",serif;color:var(--gold);font-size:1.02rem;letter-spacing:.02em}
+.quote-card figcaption span{display:block;color:var(--faint);font-size:.86rem;line-height:1.5;margin-top:5px}
+/* campaign ground work */
+.field-band{margin-top:64px}
+.field-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.field-card{background:rgba(255,201,94,.04);border:1px solid var(--line2);border-radius:var(--radius);padding:26px 24px}
+.field-card h3{font-size:1.05rem;margin-bottom:10px;color:var(--gold)}
+.field-card p{color:var(--muted);font-size:.95rem;line-height:1.65}
+@media(max-width:900px){.quote-grid{grid-template-columns:1fr}.field-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -1221,6 +1238,24 @@ section{overflow-x:clip}
       </aside>
     </div>
   </div>
+
+    <div class="field-band reveal">
+      <p class="num">The ground work</p>
+      <div class="field-grid">
+        <article class="field-card">
+          <h3>Going to the villages</h3>
+          <p>The reels were not made from a desk. The work took me out to the villages in the constituency, where the campaign was actually being fought.</p>
+        </article>
+        <article class="field-card">
+          <h3>Meeting people</h3>
+          <p>Meeting the people who would vote: hearing what they cared about and what they said about the candidate, before anything went on camera.</p>
+        </article>
+        <article class="field-card">
+          <h3>Turning it into the reels</h3>
+          <p>Planning, scripting and producing the campaign reels out of what we saw and heard on the ground, so the candidate was in front of people instead of on a poster.</p>
+        </article>
+      </div>
+    </div>
 </section>
 
 
@@ -1282,6 +1317,24 @@ section{overflow-x:clip}
   <div class="cred-grid" id="credgrid"></div>
 </div></section>
 
+<section id="testimonials" class="tint"><div class="wrap">
+  <div class="sec-head reveal">
+    <p class="num">12 / Testimonials</p>
+    <h2>What colleagues <em>say</em></h2>
+    <p>Two recommendations written on my LinkedIn in November 2026, quoted word for word.</p>
+  </div>
+  <div class="quote-grid">
+    <figure class="quote-card reveal">
+      <blockquote>I had the pleasure of working with Kripal Singh and found him to be a dedicated, professional, and supportive individual. He demonstrates strong commitment to his work, maintains a positive attitude, and approaches responsibilities with sincerity and professionalism. I truly appreciate his collaborative approach and wish him continued success in his career.</blockquote>
+      <figcaption><b>Vivek Satpute</b><span>Freelance Software Developer &middot; Node.js, Angular, Python, FastAPI &middot; LinkedIn recommendation, 22 November 2026</span></figcaption>
+    </figure>
+    <figure class="quote-card reveal d1">
+      <blockquote>I would like to recommend him as he is very supportive, cooperative, hardworking, and responsible. He always maintains a positive attitude and is willing to help others whenever required. I believe he would be a valuable addition to the team.</blockquote>
+      <figcaption><b>Sandeep Silawat</b><span>Sales and administrative executive &middot; LinkedIn recommendation, 22 November 2026</span></figcaption>
+    </figure>
+  </div>
+</div></section>
+
 <section class="contact" id="contact">
   <svg class="ring" viewBox="0 0 200 200" fill="none" aria-hidden="true">
     <circle cx="100" cy="100" r="96" stroke="#f5a623" stroke-width=".6" stroke-dasharray="4 7"/>
@@ -1289,7 +1342,7 @@ section{overflow-x:clip}
     <polygon points="100,20 169,140 31,140" stroke="#ffc95e" stroke-width=".5"/>
     <polygon points="100,180 31,60 169,60" stroke="#ffc95e" stroke-width=".5"/>
   </svg>
-  <p class="num" style="position:relative">12 / Contact</p>
+  <p class="num" style="position:relative">13 / Contact</p>
   <h2>Let&rsquo;s make something people <em>can&rsquo;t scroll past.</em></h2>
   <div class="contact-list" id="contact-list"></div>
   <div class="links" id="links"></div>
@@ -1332,7 +1385,7 @@ window.PORTFOLIO = {
     "I manage multi-product operations and client success at MR Softwares in Ujjain, working across revenue generation, sales conversion, client operations and software delivery across multiple EdTech and SaaS products. I connect client needs with hands-on ERP implementation, process automation and coordination across sales, development and support.",
     "My work spans eSchoolApp for school management, SCS for High Court cause lists and case information, Shramdoot for HR and payroll, and WaahApp for WhatsApp marketing and automation. I handle client demos, user training, onboarding and implementation, and stay involved in client relationships, lead generation and sales. I previously led support operations; since June 2026, my work has included revenue generation and sales conversion, working alongside the support team.",
     "I coordinate with teams and external providers on WhatsApp Business API, payment gateways, SMS, GPS, telecalling and courier integrations. My payment-integration work includes NTT DATA Payment Services, GrayQuest and ICICI Bank. School ERP delivery also includes data migration and hands-on GPS tracker installations.",
-    "I automate practical workflows using Python, Selenium, Google Sheets and Apps Script. My projects include demo-kit dispatch and shipment tracking with Google Chat notifications, data-extraction workflows and an OpenCV face-cropping tool. I also handle day-to-day courier operations.",
+    "I automate practical workflows using Python, Selenium, Google Sheets and Apps Script. My projects include demo-kit dispatch and shipment tracking with Google Chat notifications, data-extraction workflows and an OpenCV face-cropping tool. I also handle day-to-day courier operations, including the Delhivery parcel workflow I automated in Sheets with Google Chat alerts.",
     "Beyond implementation, I plan and create content, edit images, manage social media, check websites and work with WordPress. I created and have run eSchoolApp's Instagram and Facebook presence, and created content for SCS. App testing, Google Play listings and deployment are also part of my work.",
     "The story videos on my own channel, Krishhh Tales, are AI-assisted and I say so plainly: I research and write every script and direct every shot, then produce voice, frames, motion and sound with AI tools (Google Flow, Gemini, ElevenLabs) and cut the final edit myself.",
     "My earlier event-operations work covered participant registration, databases, accommodation and on-ground coordination. I am pursuing an MBA alongside my work and welcome connections in software operations, ERP, customer success, sales, automation and marketing."
@@ -1377,7 +1430,7 @@ window.PORTFOLIO = {
       { value: "25,000+", label: "Facebook followers" },
       { value: "\u224828,800", label: "Following across all three" }
     ],
-    note: "Public counts on 30 December 2026. Instagram and Facebook do not show a channel-wide view total publicly, so the views figure above is YouTube's."
+    note: "Public counts on 30 December 2026. Instagram and Facebook do not show a channel-wide view total publicly, so the views figure above is YouTube's. In December 2026 I also started a second channel, Krishhh Unfiltered, for everyday and funny clips, on YouTube, Instagram and Facebook."
   },
 
   // Big 16:9 videos shown at the top of the work section.
@@ -1468,7 +1521,7 @@ window.PORTFOLIO = {
     { name: "Demo reminder utility", stack: ["WhatsApp Business API", "Apps Script"], text: "Sends clients WhatsApp reminders when a demo is booked, on the day and 10 minutes before, and alerts the sales team." },
     { name: "Subscriber email automation", stack: ["Google Apps Script"], text: "Automated email flows for product subscribers." },
     { name: "Expense entry and confirmation mails", stack: ["Google Forms", "Apps Script"], text: "Gives every expense form entry a serial number and sends a confirmation email automatically." },
-    { name: "Lead data pipelines", stack: ["Python", "scraping"], text: "Collects and cleans public datasets of schools, coaching centres and institutes for sales outreach." },
+    { name: "Lead data pipelines", stack: ["Python", "scraping"], text: "Collects and cleans public datasets of schools, coaching centres, institutes and, for SCS, High Court lawyer records, for sales outreach." },
     { name: "Multi-agent video pipeline", stack: ["AI agents", "Google Sheets"], text: "One Google Sheet hub that several AI agents read and update: topics, scripts, approvals, posting schedule and analytics for Krishhh Tales." }
   ],
 
