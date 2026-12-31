@@ -113,6 +113,8 @@ nav a.cta{background:linear-gradient(135deg,var(--copper),var(--amber));color:#2
 .chip svg{width:17px;height:17px;stroke:var(--gold);flex:none}
 .chip.c1{top:9%;left:-13%}.chip.c2{top:30%;right:-14%;animation-delay:-1.4s}
 .chip.c3{bottom:30%;left:-16%;animation-delay:-2.6s}.chip.c4{bottom:12%;right:-11%;animation-delay:-3.8s}
+.chip.c5{bottom:50%;left:-19%;animation-delay:-4.6s}.chip.c6{bottom:68%;right:-16%;animation-delay:-2.2s}
+@media(max-width:1080px){.chip.c5{left:-2%}.chip.c6{right:-2%}}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-11px)}}
 @media(max-width:1080px){.chip.c1{left:-4%}.chip.c2{right:-4%}.chip.c3{left:-5%}.chip.c4{right:-3%}}
 @media(max-width:900px){
@@ -741,9 +743,10 @@ section>.embed-note,section>.num,section>.toolstack{position:relative;z-index:1}
   -webkit-text-stroke:1.5px rgba(255,201,94,.34);pointer-events:none;padding:0 12px}
 #spheres{display:block;width:100%;height:500px;touch-action:pan-y;cursor:grab}
 #spheres:active{cursor:grabbing}
-.toolstack-hint{position:absolute;right:18px;bottom:14px;color:var(--faint);font-size:.78rem;
-  font-weight:700;letter-spacing:.16em;text-transform:uppercase;pointer-events:none}
-@media(max-width:640px){#spheres{height:430px}}
+.toolstack-hint{position:absolute;right:16px;bottom:12px;color:var(--faint);font-size:.72rem;
+  font-weight:700;letter-spacing:.16em;text-transform:uppercase;pointer-events:none;
+  background:rgba(14,7,4,.72);border:1px solid var(--line2);border-radius:999px;padding:5px 11px}
+@media(max-width:640px){#spheres{height:520px}}
 
 /* --- 6. career timeline: central line, travelling glow marker --- */
 #exp{position:relative;padding-left:0}
@@ -1045,6 +1048,8 @@ section{overflow-x:clip}
       <span class="chip c2" data-depth="-20"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg>Automation</span>
       <span class="chip c3" data-depth="-26"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="13" height="12" rx="2"/><path d="M15 10l7-3v10l-7-3"/></svg>AI Film</span>
       <span class="chip c4" data-depth="20"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Social</span>
+      <span class="chip c5" data-depth="-18"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M21 3v6h-6"/></svg>Lead gen</span>
+      <span class="chip c6" data-depth="24"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 6H9.5a3.5 3.5 0 000 7H14a3.5 3.5 0 010 7H6"/></svg>Sales</span>
     </div>
     <div class="hero-right">
       <p class="iam">I am a</p>
@@ -1383,7 +1388,7 @@ window.PORTFOLIO = {
   // Long About, mirrored from my LinkedIn. One paragraph per line.
   about: [
     "I manage multi-product operations and client success at MR Softwares in Ujjain, working across revenue generation, sales conversion, client operations and software delivery across multiple EdTech and SaaS products. I connect client needs with hands-on ERP implementation, process automation and coordination across sales, development and support.",
-    "My work spans eSchoolApp for school management, SCS for High Court cause lists and case information, Shramdoot for HR and payroll, and WaahApp for WhatsApp marketing and automation. I handle client demos, user training, onboarding and implementation, and stay involved in client relationships, lead generation and sales. I previously led support operations; since June 2026, my work has included revenue generation and sales conversion, working alongside the support team.",
+    "My work spans eSchoolApp for school management, SCS for High Court cause lists and case information, Shramdoot for HR and payroll, and WaahApp for WhatsApp marketing and automation. I handle client demos, user training, onboarding and implementation, and stay involved in client relationships, lead generation and sales. That includes escalations, retention and renewals across school and institution accounts. I previously led support operations; since June 2026, my work has included revenue generation and sales conversion, working alongside the support team.",
     "I coordinate with teams and external providers on WhatsApp Business API, payment gateways, SMS, GPS, telecalling and courier integrations. My payment-integration work includes NTT DATA Payment Services, GrayQuest and ICICI Bank. School ERP delivery also includes data migration and hands-on GPS tracker installations.",
     "I automate practical workflows using Python, Selenium, Google Sheets and Apps Script. My projects include demo-kit dispatch and shipment tracking with Google Chat notifications, data-extraction workflows and an OpenCV face-cropping tool. I also handle day-to-day courier operations, including the Delhivery parcel workflow I automated in Sheets with Google Chat alerts.",
     "Beyond implementation, I plan and create content, edit images, manage social media, check websites and work with WordPress. I created and have run eSchoolApp's Instagram and Facebook presence, and created content for SCS. App testing, Google Play listings and deployment are also part of my work.",
@@ -1539,8 +1544,8 @@ window.PORTFOLIO = {
   skills: [
     { group: "AI video", items: ["ElevenLabs (voice, SFX, music)", "Google Flow", "Gemini", "Meta AI", "AI agent workflows", "Prompt design for consistent characters"] },
     { group: "Design & edit", items: ["Short-form editing", "Thumbnail & poster design", "Kinetic captions", "3D / anime / paper-cut looks", "Sound design", "Canva", "CapCut", "ffmpeg"] },
-    { group: "Content & growth", items: ["Hindi & English scripting", "Hooks & retention", "YouTube Studio", "Meta Business Suite", "Social Media Marketing", "Series planning"] },
-    { group: "Operations & delivery", items: ["Operations Management", "ERP implementation & training", "Team leadership", "Client onboarding & success", "Lead generation", "QA testing", "WordPress", "Google Workspace"] },
+    { group: "Content & growth", items: ["Hindi & English scripting", "Hooks & retention", "YouTube Studio", "Meta Business Suite", "Social Media Marketing", "Social media management: calendars, publishing, community replies", "Series planning"] },
+    { group: "Operations & delivery", items: ["Operations Management", "ERP implementation & training", "Team leadership", "Client onboarding & success", "Client relationships, escalations & renewals", "Lead generation & lead data pipelines", "Sales conversion & product demos", "QA testing", "WordPress", "Google Workspace"] },
     { group: "Tech", items: ["Google Apps Script", "Python", "Selenium", "OpenCV", "Google Sheets", "WhatsApp Business API", "Google Play Console", "School ERP (QA & support)", "PayPal integration"] },
     { group: "Also on LinkedIn", items: ["ERP implementation project management", "Accelerated growth", "Labor and employment law", "On-air reporting"] }
   ],
@@ -1557,7 +1562,8 @@ window.PORTFOLIO = {
         "Work with external providers on WhatsApp Business API, payment-gateway, SMS, GPS, telecalling and courier integrations.",
         "Biomax biometric attendance integration for Shramdoot.",
         "Python, Selenium, Google Sheets and Apps Script for data-extraction and operations automation, including demo-kit dispatch and shipment updates, plus OpenCV image-processing workflows.",
-        "Product content planning and creation, social media, website checks and WordPress, app testing, Google Play listings and deployment."
+        "Product content planning and creation, social media management (planning, calendars, publishing and community replies), website checks and WordPress, app testing, Google Play listings and deployment.
+Client relationships across school and institution accounts, including escalations, retention and renewals."
       ]
     },
     {
@@ -1613,7 +1619,7 @@ window.PORTFOLIO = {
       when: "Jan 2019 – Jan 2023",
       title: "Bachelor of Commerce (B.Com)",
       org: "Maharishi Mahesh Yogi Vedic Vishwavidyalaya",
-      text: "Business and commerce, studied alongside ERP implementation, operations and automation work."
+      text: "Business and commerce, 2022, first division. Studied alongside ERP implementation, operations and automation work."
     }
   ],
 
@@ -2259,7 +2265,7 @@ window.PORTFOLIO.reach = {
     }
     function seed(){
       balls = tools.map(function(name, i){
-        var rad = (W < 640 ? 22 : 32) + (name.length % 5) * 4;
+        var rad = (W < 640 ? 17 : 32) + (name.length % 5) * 3;
         return { name: name, r: rad,
           x: rad + Math.random() * Math.max(W - rad * 2, 10),
           y: -rad - i * 46, vx: (Math.random() - .5) * 2, vy: Math.random() * 2,
